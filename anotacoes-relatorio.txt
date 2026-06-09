@@ -1,0 +1,5 @@
+
+
+Parte de resultados: (Heurística)
+"Durante os testes iniciais com o algoritmo IDA*, observou-se que instâncias complexas do 15-puzzle excediam o tempo limite de 10 minutos quando submetidas à Distância de Manhattan pura. Isso decorre do fato de o IDA* não armazenar estados visitados globalmente, gerando reavaliações redundantes de caminhos. Para solucionar o problema e viabilizar a execução, foi implementada a técnica de Conflito Linear (Linear Conflict), reduzindo o espaço de busca exponencial para poucos segundos."
+

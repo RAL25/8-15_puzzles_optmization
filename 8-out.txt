@@ -1,0 +1,400 @@
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 181
+Tempo de Execucao: 1.9389 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 958
+Tempo de Execucao: 9.53558 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2623
+Tempo de Execucao: 23.1543 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 369
+Tempo de Execucao: 2.16953 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 336
+Tempo de Execucao: 2.18454 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 14
+Estados Avaliados: 24
+Tempo de Execucao: 0.193792 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 821
+Tempo de Execucao: 5.79474 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 120
+Tempo de Execucao: 0.709532 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1452
+Tempo de Execucao: 8.96511 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 625
+Tempo de Execucao: 3.90864 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2561
+Tempo de Execucao: 18.073 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 670
+Tempo de Execucao: 4.71913 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 151
+Tempo de Execucao: 0.883869 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 4398
+Tempo de Execucao: 30.5334 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 302
+Tempo de Execucao: 2.02861 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 8372
+Tempo de Execucao: 61.5047 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 184
+Tempo de Execucao: 1.1812 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 765
+Tempo de Execucao: 4.42392 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 1602
+Tempo de Execucao: 10.0802 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 1286
+Tempo de Execucao: 7.72041 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 407
+Tempo de Execucao: 2.45048 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 388
+Tempo de Execucao: 2.19164 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 529
+Tempo de Execucao: 3.03496 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 345
+Tempo de Execucao: 2.11016 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 194
+Tempo de Execucao: 1.08218 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1265
+Tempo de Execucao: 7.47577 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 468
+Tempo de Execucao: 3.21995 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1300
+Tempo de Execucao: 8.3297 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 480
+Tempo de Execucao: 2.91657 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 706
+Tempo de Execucao: 4.77002 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 926
+Tempo de Execucao: 6.64255 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 435
+Tempo de Execucao: 3.04741 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 2475
+Tempo de Execucao: 18.2963 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 777
+Tempo de Execucao: 4.88924 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 582
+Tempo de Execucao: 3.36906 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 811
+Tempo de Execucao: 4.78512 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 402
+Tempo de Execucao: 2.52037 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 200
+Tempo de Execucao: 1.30989 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 761
+Tempo de Execucao: 4.53439 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 357
+Tempo de Execucao: 2.05076 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 189
+Tempo de Execucao: 1.03795 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 347
+Tempo de Execucao: 2.13341 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 325
+Tempo de Execucao: 1.85336 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 305
+Tempo de Execucao: 1.72677 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 10
+Estados Avaliados: 11
+Tempo de Execucao: 0.051913 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2662
+Tempo de Execucao: 16.5538 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 1325
+Tempo de Execucao: 7.81751 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 86
+Tempo de Execucao: 0.50393 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 411
+Tempo de Execucao: 2.31406 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 586
+Tempo de Execucao: 3.41853 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 334
+Tempo de Execucao: 1.87614 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 172
+Tempo de Execucao: 1.03925 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 11
+Estados Avaliados: 14
+Tempo de Execucao: 0.085629 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 118
+Tempo de Execucao: 0.728365 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 577
+Tempo de Execucao: 3.64274 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2367
+Tempo de Execucao: 15.2948 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 726
+Tempo de Execucao: 4.42602 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 289
+Tempo de Execucao: 1.67887 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 27
+Estados Avaliados: 3032
+Tempo de Execucao: 18.9083 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 120
+Tempo de Execucao: 0.652378 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 333
+Tempo de Execucao: 1.88061 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1071
+Tempo de Execucao: 6.84373 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 320
+Tempo de Execucao: 1.82618 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 7235
+Tempo de Execucao: 48.4918 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 313
+Tempo de Execucao: 1.90227 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 6208
+Tempo de Execucao: 42.0915 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 169
+Tempo de Execucao: 0.95508 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 977
+Tempo de Execucao: 5.74452 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 383
+Tempo de Execucao: 2.22107 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 159
+Tempo de Execucao: 0.87733 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 253
+Tempo de Execucao: 1.45649 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 5282
+Tempo de Execucao: 39.6127 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 1085
+Tempo de Execucao: 6.69822 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 206
+Tempo de Execucao: 1.14499 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 100
+Tempo de Execucao: 0.599524 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 304
+Tempo de Execucao: 1.89927 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 777
+Tempo de Execucao: 4.62305 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 1304
+Tempo de Execucao: 7.79651 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2893
+Tempo de Execucao: 20.9921 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 684
+Tempo de Execucao: 4.26126 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1362
+Tempo de Execucao: 12.0267 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2522
+Tempo de Execucao: 17.4762 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 210
+Tempo de Execucao: 1.16087 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1450
+Tempo de Execucao: 9.25822 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2824
+Tempo de Execucao: 19.9048 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1044
+Tempo de Execucao: 7.4363 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 3421
+Tempo de Execucao: 22.6612 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1699
+Tempo de Execucao: 11.0223 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2943
+Tempo de Execucao: 19.0964 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 2834
+Tempo de Execucao: 18.6565 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1780
+Tempo de Execucao: 11.3984 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 588
+Tempo de Execucao: 3.75278 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 351
+Tempo de Execucao: 2.47996 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 286
+Tempo de Execucao: 1.73821 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 1028
+Tempo de Execucao: 6.63818 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 737
+Tempo de Execucao: 4.63415 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 16
+Estados Avaliados: 243
+Tempo de Execucao: 1.42153 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 11
+Estados Avaliados: 28
+Tempo de Execucao: 0.184205 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 307
+Tempo de Execucao: 1.80783 ms
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1960
+Tempo de Execucao: 13.009 ms
