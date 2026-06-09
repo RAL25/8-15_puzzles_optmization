@@ -1,5 +1,8 @@
-
-
 Parte de resultados: (Heurística)
 "Durante os testes iniciais com o algoritmo IDA*, observou-se que instâncias complexas do 15-puzzle excediam o tempo limite de 10 minutos quando submetidas à Distância de Manhattan pura. Isso decorre do fato de o IDA* não armazenar estados visitados globalmente, gerando reavaliações redundantes de caminhos. Para solucionar o problema e viabilizar a execução, foi implementada a técnica de Conflito Linear (Linear Conflict), reduzindo o espaço de busca exponencial para poucos segundos."
 
+Parte de métodos (redirecionamento de entrada e saída):
+"Optou-se pela utilização do redirecionamento de entrada padrão via terminal (./main < instâncias.txt) em conformidade com a filosofia de design Unix. Essa abordagem simplifica o código-fonte ao dispensar o gerenciamento manual de ponteiros de arquivos (std::ifstream), delegando ao sistema operacional o controle de fluxo. O consumo de memória RAM para a leitura das instâncias permanece otimizado e sob demanda por meio de buffering nativo do fluxo de entrada (std::cin), processando cada configuração de tabuleiro individualmente."
+
+Parte de Modelagem e Heurísticas:
+"A implementação inicial do Conflito Linear realizava uma varredura combinatória simples de pares em inversão. Contudo, constatou-se que essa abordagem é teoricamente inadmissível, pois superestima o custo real quando três ou mais peças estão simultaneamente em conflito na mesma linha/coluna (visto que mover uma única peça para fora da linha pode resolver múltiplos conflitos ao mesmo tempo). Para preservar a garantia de otimalidade do algoritmo IDA*, exigida no escopo do projeto, refinou-se a heurística aplicando o Algoritmo Guloso de Resolução de Conflitos de Hansson. Este método monta uma matriz de dependências e elimina iterativamente o vértice (peça) com o maior grau de conflito, assegurando uma subestimativa estritamente admissível e acelerando drasticamente a convergência da busca."
