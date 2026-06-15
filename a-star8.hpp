@@ -6,37 +6,32 @@
 #include <cmath>
 #include <chrono>
 #include <algorithm>
+#include <set>
+#include <memory>
 
-// Representação do tabuleiro do 8-puzzle (vetor de 9 posições)
+using namespace std;
+
 struct State {
-    std::vector<int> board;
-    int g, h;
-    int zero_index; // Posição do número 0 (espaço vazio)
-    
-    int get_f() const { return g + h; }
+    vector<int> board;
+    int currentCost, heuristicCost;
+    int zero_idx;
+    shared_ptr<State> parent;
 
-    // Operador para a Fila de Prioridade ordenar do MENOR para o MAIOR f(n)
-    bool operator>(const State& other) const {
-        return this->get_f() > other.get_f();
+    int get_totalCost() const { return currentCost + heuristicCost; }
+
+    State(vector<int> board, int currentCost, int heuristicCost, int zero_index, shared_ptr<State> parent = nullptr) :
+        board(board), currentCost(currentCost), heuristicCost(heuristicCost), zero_idx(zero_index), parent(parent) {
     }
 };
 
-// Custom Hash para permitir o uso de std::vector no std::unordered_set (Closed List)
-struct VectorHash {
-    std::size_t operator()(const std::vector<int>& v) const {
-        std::size_t hash = 0;
-        for (int i : v) {
-            hash ^= std::hash<int>()(i) + 0x9e3779b9 + (hash << 6) + (hash >> 2);
-        }
-        return hash;
+struct CompareNode {
+    bool operator()(const shared_ptr<State>& a, const shared_ptr<State>& b) const {
+        return a->get_totalCost() > b->get_totalCost();
     }
 };
-
-// Estado objetivo final do 8-puzzle (conforme as instâncias)
-const std::vector<int> GOAL = {1, 2, 3, 4, 5, 6, 7, 8, 0};
 
 // Função para calcular a Distância de Manhattan (Heurística h(n))
-int calculateManhattan(const std::vector<int>& board) {
+int calculateManhattan(const vector<int>& board) {
     int distance = 0;
     for (int i = 0; i < 9; ++i) {
         int value = board[i];
@@ -44,20 +39,29 @@ int calculateManhattan(const std::vector<int>& board) {
             // Posição atual (x1, y1)
             int curr_x = i / 3;
             int curr_y = i % 3;
-            // Posição objetivo (x2, y2) correspondente ao valor
-            int target_idx = value - 1; 
+            int target_idx = value - 1;
             int target_x = target_idx / 3;
             int target_y = target_idx % 3;
-            
-            distance += std::abs(curr_x - target_x) + std::abs(curr_y - target_y);
+
+            distance += abs(curr_x - target_x) + abs(curr_y - target_y);
         }
     }
     return distance;
 }
 
+struct VectorHash {
+    size_t operator()(const vector<int>& board) const {
+        size_t hash_value = 0;
+        for (int x : board) {
+            hash_value ^= hash<int>()(x) + 0x9e3779b9 + (hash_value << 6) + (hash_value >> 2);
+        }
+        return hash_value;
+    }
+};
+
 // Retorna os índices vizinhos válidos para mover o espaço '0'
-std::vector<int> getNeighbors(int zero_idx) {
-    std::vector<int> neighbors;
+vector<int> getNeighbors(int zero_idx) {
+    vector<int> neighbors;
     int r = zero_idx / 3;
     int c = zero_idx % 3;
 
@@ -70,74 +74,70 @@ std::vector<int> getNeighbors(int zero_idx) {
 }
 
 // Algoritmo A* principal
-void solveAStar(const std::vector<int>& initial_board) {
+void solveAStar(const Instance& instance, const vector<int>& GOAL) {
+
+    vector<int> initialBoard = instance.getBoard();
+    int zeroIdxInitial = -1;
+
+    for (size_t i = 0; i < initialBoard.size(); i++) {
+        if (initialBoard[i] == 0) {
+            zeroIdxInitial = i;
+            break;
+        }
+    }
+
     // Fila de prioridade (Open List) - menor f(n) no topo
-    std::priority_queue<State, std::vector<State>, std::greater<State>> open_list;
-    
-    // Tabela hash para estados visitados (Closed List)
-    std::unordered_set<std::vector<int>, VectorHash> closed_list;
+    priority_queue<shared_ptr<State>, vector<shared_ptr<State>>, CompareNode> open_list;
+    unordered_set<vector<int>, VectorHash> closed_list;
 
-    // Inicializa o estado inicial
-    State start;
-    start.board = initial_board;
-    start.g = 0;
-    start.h = calculateManhattan(initial_board);
-    auto it = std::find(initial_board.begin(), initial_board.end(), 0);
-    start.zero_index = std::distance(initial_board.begin(), it);
+    int initialHeuristic = calculateManhattan(initialBoard);
+    auto startState = make_shared<State>(initialBoard, 0, initialHeuristic, zeroIdxInitial, nullptr);
+    open_list.push(startState);
 
-    open_list.push(start);
-    
-    unsigned long long states_evaluated = 0; // Contador exigido pelo professor
-    auto start_time = std::chrono::high_resolution_clock::now();
+    unsigned long long states_evaluated = 0;
+    auto start_time = chrono::high_resolution_clock::now();
 
     while (!open_list.empty()) {
-        State current = open_list.top();
+        auto current = open_list.top();
         open_list.pop();
 
         // Se já foi visitado por um caminho menor, ignora
-        if (closed_list.count(current.board)) continue;
-        
-        // Marca como visitado e incrementa avaliação
-        closed_list.insert(current.board);
-        states_evaluated++; 
+        if (closed_list.count(current->board)) continue;
+
+        // Marca como visitado
+        closed_list.insert(current->board);
+        states_evaluated++;
 
         // Verifica se alcançou o objetivo
-        if (current.board == GOAL) {
-            auto end_time = std::chrono::high_resolution_clock::now();
-            std::chrono::duration<double, std::milli> duration = end_time - start_time;
+        if (current->board == GOAL) {
+            auto end_time = chrono::high_resolution_clock::now();
+            chrono::duration<double, milli> duration = end_time - start_time;
 
-            std::cout << "--- SOLUÇÃO ENCONTRADA ---" << std::endl;
-            std::cout << "Custo Ótimo (Movimentos): " << current.g << std::endl; 
-            std::cout << "Estados Avaliados: " << states_evaluated << std::endl; 
-            std::cout << "Tempo de Execucao: " << duration.count() << " ms" << std::endl; 
+            cout << "--- SOLUÇÃO ENCONTRADA ---" << endl;
+            cout << "Custo Ótimo (Movimentos): " << current->currentCost << endl;
+            cout << "Estados Avaliados: " << states_evaluated << endl;
+            cout << "Tempo de Execucao: " << duration.count() << " ms" << endl;
             return;
         }
 
         // Expande os nós vizinhos gerando novos estados válidos
-        for (int next_zero : getNeighbors(current.zero_index)) {
-            State next_state = current;
-            
-            // Realiza o movimento trocando o '0' de posição
-            std::swap(next_state.board[current.zero_index], next_state.board[next_zero]);
-            
-            if (closed_list.count(next_state.board) == 0) {
-                next_state.g = current.g + 1;
-                next_state.h = calculateManhattan(next_state.board);
-                next_state.zero_index = next_zero;
-                
-                open_list.push(next_state);
-            }
+        vector<int> neighbors = getNeighbors(current->zero_idx);
+
+        for (int next_zero : neighbors) {
+            vector<int> next_state = current->board;
+
+            // Realiza o movimento
+            swap(next_state[current->zero_idx], next_state[next_zero]);
+
+            if (closed_list.count(next_state)) continue;
+
+            int new_current_cost = current->currentCost + 1;
+            int new_heuristic_cost = calculateManhattan(next_state);
+
+            auto nextStatePtr = make_shared<State>(next_state, new_current_cost, new_heuristic_cost, next_zero, current);
+            open_list.push(nextStatePtr);
         }
     }
-    std::cout << "Nao foi possivel encontrar uma solucao." << std::endl;
+
+    cout << "Nao foi possivel encontrar uma solucao." << endl;
 }
-
-// int main() {
-//     // Exemplo de instância simples do 8-puzzle (equivalente às do arquivo txt)
-//     // 1 0 7 5 2 4 3 8 6 (Retirado das instâncias fornecidas)
-//     std::vector<int> initial_instance = {1, 0, 7, 5, 2, 4, 3, 8, 6}; 
-
-//     solveAStar(initial_instance);
-
-//     return 0;
-// }

@@ -1,0 +1,10060 @@
+5 6 2 
+7 1 8 
+3 4 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 181
+Tempo de Execucao: 1.39894 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 6 2 
+7 1 8 
+3 4 0 
+Passo 1: 
+5 6 2 
+7 1 0 
+3 4 8 
+Passo 2: 
+5 6 0 
+7 1 2 
+3 4 8 
+Passo 3: 
+5 0 6 
+7 1 2 
+3 4 8 
+Passo 4: 
+5 1 6 
+7 0 2 
+3 4 8 
+Passo 5: 
+5 1 6 
+0 7 2 
+3 4 8 
+Passo 6: 
+5 1 6 
+3 7 2 
+0 4 8 
+Passo 7: 
+5 1 6 
+3 7 2 
+4 0 8 
+Passo 8: 
+5 1 6 
+3 0 2 
+4 7 8 
+Passo 9: 
+5 1 6 
+0 3 2 
+4 7 8 
+Passo 10: 
+0 1 6 
+5 3 2 
+4 7 8 
+Passo 11: 
+1 0 6 
+5 3 2 
+4 7 8 
+Passo 12: 
+1 3 6 
+5 0 2 
+4 7 8 
+Passo 13: 
+1 3 6 
+5 2 0 
+4 7 8 
+Passo 14: 
+1 3 0 
+5 2 6 
+4 7 8 
+Passo 15: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 16: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 17: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 3 2 
+8 7 1 
+4 0 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 958
+Tempo de Execucao: 7.99199 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 3 2 
+8 7 1 
+4 0 6 
+Passo 1: 
+5 3 2 
+8 0 1 
+4 7 6 
+Passo 2: 
+5 3 2 
+0 8 1 
+4 7 6 
+Passo 3: 
+5 3 2 
+4 8 1 
+0 7 6 
+Passo 4: 
+5 3 2 
+4 8 1 
+7 0 6 
+Passo 5: 
+5 3 2 
+4 0 1 
+7 8 6 
+Passo 6: 
+5 3 2 
+4 1 0 
+7 8 6 
+Passo 7: 
+5 3 0 
+4 1 2 
+7 8 6 
+Passo 8: 
+5 0 3 
+4 1 2 
+7 8 6 
+Passo 9: 
+5 1 3 
+4 0 2 
+7 8 6 
+Passo 10: 
+5 1 3 
+4 2 0 
+7 8 6 
+Passo 11: 
+5 1 3 
+4 2 6 
+7 8 0 
+Passo 12: 
+5 1 3 
+4 2 6 
+7 0 8 
+Passo 13: 
+5 1 3 
+4 2 6 
+0 7 8 
+Passo 14: 
+5 1 3 
+0 2 6 
+4 7 8 
+Passo 15: 
+0 1 3 
+5 2 6 
+4 7 8 
+Passo 16: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 17: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 18: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 0 7 
+5 2 4 
+3 8 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2623
+Tempo de Execucao: 25.1025 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 0 7 
+5 2 4 
+3 8 6 
+Passo 1: 
+1 7 0 
+5 2 4 
+3 8 6 
+Passo 2: 
+1 7 4 
+5 2 0 
+3 8 6 
+Passo 3: 
+1 7 4 
+5 0 2 
+3 8 6 
+Passo 4: 
+1 7 4 
+0 5 2 
+3 8 6 
+Passo 5: 
+1 7 4 
+3 5 2 
+0 8 6 
+Passo 6: 
+1 7 4 
+3 5 2 
+8 0 6 
+Passo 7: 
+1 7 4 
+3 0 2 
+8 5 6 
+Passo 8: 
+1 7 4 
+0 3 2 
+8 5 6 
+Passo 9: 
+0 7 4 
+1 3 2 
+8 5 6 
+Passo 10: 
+7 0 4 
+1 3 2 
+8 5 6 
+Passo 11: 
+7 4 0 
+1 3 2 
+8 5 6 
+Passo 12: 
+7 4 2 
+1 3 0 
+8 5 6 
+Passo 13: 
+7 4 2 
+1 0 3 
+8 5 6 
+Passo 14: 
+7 4 2 
+0 1 3 
+8 5 6 
+Passo 15: 
+0 4 2 
+7 1 3 
+8 5 6 
+Passo 16: 
+4 0 2 
+7 1 3 
+8 5 6 
+Passo 17: 
+4 1 2 
+7 0 3 
+8 5 6 
+Passo 18: 
+4 1 2 
+7 5 3 
+8 0 6 
+Passo 19: 
+4 1 2 
+7 5 3 
+0 8 6 
+Passo 20: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 21: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 6 4 
+2 8 0 
+5 7 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 369
+Tempo de Execucao: 3.37649 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 6 4 
+2 8 0 
+5 7 1 
+Passo 1: 
+3 6 4 
+2 0 8 
+5 7 1 
+Passo 2: 
+3 6 4 
+2 7 8 
+5 0 1 
+Passo 3: 
+3 6 4 
+2 7 8 
+5 1 0 
+Passo 4: 
+3 6 4 
+2 7 0 
+5 1 8 
+Passo 5: 
+3 6 0 
+2 7 4 
+5 1 8 
+Passo 6: 
+3 0 6 
+2 7 4 
+5 1 8 
+Passo 7: 
+0 3 6 
+2 7 4 
+5 1 8 
+Passo 8: 
+2 3 6 
+0 7 4 
+5 1 8 
+Passo 9: 
+2 3 6 
+7 0 4 
+5 1 8 
+Passo 10: 
+2 3 6 
+7 1 4 
+5 0 8 
+Passo 11: 
+2 3 6 
+7 1 4 
+0 5 8 
+Passo 12: 
+2 3 6 
+0 1 4 
+7 5 8 
+Passo 13: 
+2 3 6 
+1 0 4 
+7 5 8 
+Passo 14: 
+2 3 6 
+1 4 0 
+7 5 8 
+Passo 15: 
+2 3 0 
+1 4 6 
+7 5 8 
+Passo 16: 
+2 0 3 
+1 4 6 
+7 5 8 
+Passo 17: 
+0 2 3 
+1 4 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 6 1 
+7 4 2 
+3 8 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 336
+Tempo de Execucao: 2.60555 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 6 1 
+7 4 2 
+3 8 5 
+Passo 1: 
+6 0 1 
+7 4 2 
+3 8 5 
+Passo 2: 
+6 4 1 
+7 0 2 
+3 8 5 
+Passo 3: 
+6 4 1 
+7 8 2 
+3 0 5 
+Passo 4: 
+6 4 1 
+7 8 2 
+0 3 5 
+Passo 5: 
+6 4 1 
+0 8 2 
+7 3 5 
+Passo 6: 
+0 4 1 
+6 8 2 
+7 3 5 
+Passo 7: 
+4 0 1 
+6 8 2 
+7 3 5 
+Passo 8: 
+4 1 0 
+6 8 2 
+7 3 5 
+Passo 9: 
+4 1 2 
+6 8 0 
+7 3 5 
+Passo 10: 
+4 1 2 
+6 0 8 
+7 3 5 
+Passo 11: 
+4 1 2 
+6 3 8 
+7 0 5 
+Passo 12: 
+4 1 2 
+6 3 8 
+7 5 0 
+Passo 13: 
+4 1 2 
+6 3 0 
+7 5 8 
+Passo 14: 
+4 1 2 
+6 0 3 
+7 5 8 
+Passo 15: 
+4 1 2 
+0 6 3 
+7 5 8 
+Passo 16: 
+0 1 2 
+4 6 3 
+7 5 8 
+Passo 17: 
+1 0 2 
+4 6 3 
+7 5 8 
+Passo 18: 
+1 2 0 
+4 6 3 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 3 8 
+2 1 4 
+7 6 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 14
+Estados Avaliados: 24
+Tempo de Execucao: 0.175694 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 3 8 
+2 1 4 
+7 6 5 
+Passo 1: 
+2 3 8 
+0 1 4 
+7 6 5 
+Passo 2: 
+2 3 8 
+1 0 4 
+7 6 5 
+Passo 3: 
+2 3 8 
+1 4 0 
+7 6 5 
+Passo 4: 
+2 3 0 
+1 4 8 
+7 6 5 
+Passo 5: 
+2 0 3 
+1 4 8 
+7 6 5 
+Passo 6: 
+0 2 3 
+1 4 8 
+7 6 5 
+Passo 7: 
+1 2 3 
+0 4 8 
+7 6 5 
+Passo 8: 
+1 2 3 
+4 0 8 
+7 6 5 
+Passo 9: 
+1 2 3 
+4 6 8 
+7 0 5 
+Passo 10: 
+1 2 3 
+4 6 8 
+7 5 0 
+Passo 11: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 12: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 13: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 14: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 8 2 
+1 5 6 
+7 3 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 821
+Tempo de Execucao: 6.53364 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 8 2 
+1 5 6 
+7 3 4 
+Passo 1: 
+8 0 2 
+1 5 6 
+7 3 4 
+Passo 2: 
+8 5 2 
+1 0 6 
+7 3 4 
+Passo 3: 
+8 5 2 
+1 6 0 
+7 3 4 
+Passo 4: 
+8 5 2 
+1 6 4 
+7 3 0 
+Passo 5: 
+8 5 2 
+1 6 4 
+7 0 3 
+Passo 6: 
+8 5 2 
+1 0 4 
+7 6 3 
+Passo 7: 
+8 5 2 
+1 4 0 
+7 6 3 
+Passo 8: 
+8 5 0 
+1 4 2 
+7 6 3 
+Passo 9: 
+8 0 5 
+1 4 2 
+7 6 3 
+Passo 10: 
+0 8 5 
+1 4 2 
+7 6 3 
+Passo 11: 
+1 8 5 
+0 4 2 
+7 6 3 
+Passo 12: 
+1 8 5 
+4 0 2 
+7 6 3 
+Passo 13: 
+1 0 5 
+4 8 2 
+7 6 3 
+Passo 14: 
+1 5 0 
+4 8 2 
+7 6 3 
+Passo 15: 
+1 5 2 
+4 8 0 
+7 6 3 
+Passo 16: 
+1 5 2 
+4 8 3 
+7 6 0 
+Passo 17: 
+1 5 2 
+4 8 3 
+7 0 6 
+Passo 18: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 19: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 20: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 0 2 
+6 4 8 
+1 7 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 120
+Tempo de Execucao: 0.994314 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 0 2 
+6 4 8 
+1 7 3 
+Passo 1: 
+5 4 2 
+6 0 8 
+1 7 3 
+Passo 2: 
+5 4 2 
+0 6 8 
+1 7 3 
+Passo 3: 
+5 4 2 
+1 6 8 
+0 7 3 
+Passo 4: 
+5 4 2 
+1 6 8 
+7 0 3 
+Passo 5: 
+5 4 2 
+1 0 8 
+7 6 3 
+Passo 6: 
+5 4 2 
+1 8 0 
+7 6 3 
+Passo 7: 
+5 4 2 
+1 8 3 
+7 6 0 
+Passo 8: 
+5 4 2 
+1 8 3 
+7 0 6 
+Passo 9: 
+5 4 2 
+1 0 3 
+7 8 6 
+Passo 10: 
+5 0 2 
+1 4 3 
+7 8 6 
+Passo 11: 
+0 5 2 
+1 4 3 
+7 8 6 
+Passo 12: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 13: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 14: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 15: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 0 8 
+4 1 2 
+6 7 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1452
+Tempo de Execucao: 12.4941 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 0 8 
+4 1 2 
+6 7 5 
+Passo 1: 
+0 3 8 
+4 1 2 
+6 7 5 
+Passo 2: 
+4 3 8 
+0 1 2 
+6 7 5 
+Passo 3: 
+4 3 8 
+1 0 2 
+6 7 5 
+Passo 4: 
+4 3 8 
+1 2 0 
+6 7 5 
+Passo 5: 
+4 3 0 
+1 2 8 
+6 7 5 
+Passo 6: 
+4 0 3 
+1 2 8 
+6 7 5 
+Passo 7: 
+4 2 3 
+1 0 8 
+6 7 5 
+Passo 8: 
+4 2 3 
+0 1 8 
+6 7 5 
+Passo 9: 
+4 2 3 
+6 1 8 
+0 7 5 
+Passo 10: 
+4 2 3 
+6 1 8 
+7 0 5 
+Passo 11: 
+4 2 3 
+6 1 8 
+7 5 0 
+Passo 12: 
+4 2 3 
+6 1 0 
+7 5 8 
+Passo 13: 
+4 2 0 
+6 1 3 
+7 5 8 
+Passo 14: 
+4 0 2 
+6 1 3 
+7 5 8 
+Passo 15: 
+4 1 2 
+6 0 3 
+7 5 8 
+Passo 16: 
+4 1 2 
+0 6 3 
+7 5 8 
+Passo 17: 
+0 1 2 
+4 6 3 
+7 5 8 
+Passo 18: 
+1 0 2 
+4 6 3 
+7 5 8 
+Passo 19: 
+1 2 0 
+4 6 3 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 21: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 2 6 
+3 1 5 
+8 0 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 625
+Tempo de Execucao: 5.05963 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 2 6 
+3 1 5 
+8 0 4 
+Passo 1: 
+7 2 6 
+3 0 5 
+8 1 4 
+Passo 2: 
+7 2 6 
+0 3 5 
+8 1 4 
+Passo 3: 
+0 2 6 
+7 3 5 
+8 1 4 
+Passo 4: 
+2 0 6 
+7 3 5 
+8 1 4 
+Passo 5: 
+2 3 6 
+7 0 5 
+8 1 4 
+Passo 6: 
+2 3 6 
+7 1 5 
+8 0 4 
+Passo 7: 
+2 3 6 
+7 1 5 
+0 8 4 
+Passo 8: 
+2 3 6 
+0 1 5 
+7 8 4 
+Passo 9: 
+2 3 6 
+1 0 5 
+7 8 4 
+Passo 10: 
+2 3 6 
+1 5 0 
+7 8 4 
+Passo 11: 
+2 3 6 
+1 5 4 
+7 8 0 
+Passo 12: 
+2 3 6 
+1 5 4 
+7 0 8 
+Passo 13: 
+2 3 6 
+1 0 4 
+7 5 8 
+Passo 14: 
+2 3 6 
+1 4 0 
+7 5 8 
+Passo 15: 
+2 3 0 
+1 4 6 
+7 5 8 
+Passo 16: 
+2 0 3 
+1 4 6 
+7 5 8 
+Passo 17: 
+0 2 3 
+1 4 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 4 7 
+0 3 6 
+8 1 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2561
+Tempo de Execucao: 21.6429 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 4 7 
+0 3 6 
+8 1 5 
+Passo 1: 
+0 4 7 
+2 3 6 
+8 1 5 
+Passo 2: 
+4 0 7 
+2 3 6 
+8 1 5 
+Passo 3: 
+4 3 7 
+2 0 6 
+8 1 5 
+Passo 4: 
+4 3 7 
+2 1 6 
+8 0 5 
+Passo 5: 
+4 3 7 
+2 1 6 
+8 5 0 
+Passo 6: 
+4 3 7 
+2 1 0 
+8 5 6 
+Passo 7: 
+4 3 0 
+2 1 7 
+8 5 6 
+Passo 8: 
+4 0 3 
+2 1 7 
+8 5 6 
+Passo 9: 
+4 1 3 
+2 0 7 
+8 5 6 
+Passo 10: 
+4 1 3 
+0 2 7 
+8 5 6 
+Passo 11: 
+0 1 3 
+4 2 7 
+8 5 6 
+Passo 12: 
+1 0 3 
+4 2 7 
+8 5 6 
+Passo 13: 
+1 2 3 
+4 0 7 
+8 5 6 
+Passo 14: 
+1 2 3 
+4 5 7 
+8 0 6 
+Passo 15: 
+1 2 3 
+4 5 7 
+0 8 6 
+Passo 16: 
+1 2 3 
+0 5 7 
+4 8 6 
+Passo 17: 
+1 2 3 
+5 0 7 
+4 8 6 
+Passo 18: 
+1 2 3 
+5 7 0 
+4 8 6 
+Passo 19: 
+1 2 3 
+5 7 6 
+4 8 0 
+Passo 20: 
+1 2 3 
+5 7 6 
+4 0 8 
+Passo 21: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 22: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 1 6 
+0 4 3 
+7 5 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 670
+Tempo de Execucao: 5.4618 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 1 6 
+0 4 3 
+7 5 8 
+Passo 1: 
+2 1 6 
+4 0 3 
+7 5 8 
+Passo 2: 
+2 1 6 
+4 3 0 
+7 5 8 
+Passo 3: 
+2 1 6 
+4 3 8 
+7 5 0 
+Passo 4: 
+2 1 6 
+4 3 8 
+7 0 5 
+Passo 5: 
+2 1 6 
+4 3 8 
+0 7 5 
+Passo 6: 
+2 1 6 
+0 3 8 
+4 7 5 
+Passo 7: 
+0 1 6 
+2 3 8 
+4 7 5 
+Passo 8: 
+1 0 6 
+2 3 8 
+4 7 5 
+Passo 9: 
+1 3 6 
+2 0 8 
+4 7 5 
+Passo 10: 
+1 3 6 
+0 2 8 
+4 7 5 
+Passo 11: 
+1 3 6 
+4 2 8 
+0 7 5 
+Passo 12: 
+1 3 6 
+4 2 8 
+7 0 5 
+Passo 13: 
+1 3 6 
+4 2 8 
+7 5 0 
+Passo 14: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 15: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 16: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 17: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 2 8 
+0 3 7 
+5 6 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 151
+Tempo de Execucao: 1.3495 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 2 8 
+0 3 7 
+5 6 4 
+Passo 1: 
+0 2 8 
+1 3 7 
+5 6 4 
+Passo 2: 
+2 0 8 
+1 3 7 
+5 6 4 
+Passo 3: 
+2 3 8 
+1 0 7 
+5 6 4 
+Passo 4: 
+2 3 8 
+1 7 0 
+5 6 4 
+Passo 5: 
+2 3 0 
+1 7 8 
+5 6 4 
+Passo 6: 
+2 0 3 
+1 7 8 
+5 6 4 
+Passo 7: 
+0 2 3 
+1 7 8 
+5 6 4 
+Passo 8: 
+1 2 3 
+0 7 8 
+5 6 4 
+Passo 9: 
+1 2 3 
+7 0 8 
+5 6 4 
+Passo 10: 
+1 2 3 
+7 6 8 
+5 0 4 
+Passo 11: 
+1 2 3 
+7 6 8 
+5 4 0 
+Passo 12: 
+1 2 3 
+7 6 0 
+5 4 8 
+Passo 13: 
+1 2 3 
+7 0 6 
+5 4 8 
+Passo 14: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 15: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 16: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 17: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 4 8 
+2 7 6 
+0 3 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 4398
+Tempo de Execucao: 36.6355 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 4 8 
+2 7 6 
+0 3 5 
+Passo 1: 
+1 4 8 
+2 7 6 
+3 0 5 
+Passo 2: 
+1 4 8 
+2 0 6 
+3 7 5 
+Passo 3: 
+1 4 8 
+2 6 0 
+3 7 5 
+Passo 4: 
+1 4 0 
+2 6 8 
+3 7 5 
+Passo 5: 
+1 0 4 
+2 6 8 
+3 7 5 
+Passo 6: 
+1 6 4 
+2 0 8 
+3 7 5 
+Passo 7: 
+1 6 4 
+0 2 8 
+3 7 5 
+Passo 8: 
+1 6 4 
+3 2 8 
+0 7 5 
+Passo 9: 
+1 6 4 
+3 2 8 
+7 0 5 
+Passo 10: 
+1 6 4 
+3 2 8 
+7 5 0 
+Passo 11: 
+1 6 4 
+3 2 0 
+7 5 8 
+Passo 12: 
+1 6 0 
+3 2 4 
+7 5 8 
+Passo 13: 
+1 0 6 
+3 2 4 
+7 5 8 
+Passo 14: 
+1 2 6 
+3 0 4 
+7 5 8 
+Passo 15: 
+1 2 6 
+0 3 4 
+7 5 8 
+Passo 16: 
+0 2 6 
+1 3 4 
+7 5 8 
+Passo 17: 
+2 0 6 
+1 3 4 
+7 5 8 
+Passo 18: 
+2 3 6 
+1 0 4 
+7 5 8 
+Passo 19: 
+2 3 6 
+1 4 0 
+7 5 8 
+Passo 20: 
+2 3 0 
+1 4 6 
+7 5 8 
+Passo 21: 
+2 0 3 
+1 4 6 
+7 5 8 
+Passo 22: 
+0 2 3 
+1 4 6 
+7 5 8 
+Passo 23: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 0 2 
+1 6 8 
+7 3 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 302
+Tempo de Execucao: 2.28857 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 0 2 
+1 6 8 
+7 3 4 
+Passo 1: 
+0 5 2 
+1 6 8 
+7 3 4 
+Passo 2: 
+1 5 2 
+0 6 8 
+7 3 4 
+Passo 3: 
+1 5 2 
+7 6 8 
+0 3 4 
+Passo 4: 
+1 5 2 
+7 6 8 
+3 0 4 
+Passo 5: 
+1 5 2 
+7 6 8 
+3 4 0 
+Passo 6: 
+1 5 2 
+7 6 0 
+3 4 8 
+Passo 7: 
+1 5 2 
+7 0 6 
+3 4 8 
+Passo 8: 
+1 5 2 
+7 4 6 
+3 0 8 
+Passo 9: 
+1 5 2 
+7 4 6 
+0 3 8 
+Passo 10: 
+1 5 2 
+0 4 6 
+7 3 8 
+Passo 11: 
+1 5 2 
+4 0 6 
+7 3 8 
+Passo 12: 
+1 5 2 
+4 3 6 
+7 0 8 
+Passo 13: 
+1 5 2 
+4 3 6 
+7 8 0 
+Passo 14: 
+1 5 2 
+4 3 0 
+7 8 6 
+Passo 15: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 16: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 17: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 2 1 
+5 0 4 
+3 8 7 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 8372
+Tempo de Execucao: 71.8756 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 2 1 
+5 0 4 
+3 8 7 
+Passo 1: 
+6 2 1 
+5 4 0 
+3 8 7 
+Passo 2: 
+6 2 1 
+5 4 7 
+3 8 0 
+Passo 3: 
+6 2 1 
+5 4 7 
+3 0 8 
+Passo 4: 
+6 2 1 
+5 0 7 
+3 4 8 
+Passo 5: 
+6 2 1 
+5 7 0 
+3 4 8 
+Passo 6: 
+6 2 0 
+5 7 1 
+3 4 8 
+Passo 7: 
+6 0 2 
+5 7 1 
+3 4 8 
+Passo 8: 
+0 6 2 
+5 7 1 
+3 4 8 
+Passo 9: 
+5 6 2 
+0 7 1 
+3 4 8 
+Passo 10: 
+5 6 2 
+3 7 1 
+0 4 8 
+Passo 11: 
+5 6 2 
+3 7 1 
+4 0 8 
+Passo 12: 
+5 6 2 
+3 0 1 
+4 7 8 
+Passo 13: 
+5 6 2 
+3 1 0 
+4 7 8 
+Passo 14: 
+5 6 0 
+3 1 2 
+4 7 8 
+Passo 15: 
+5 0 6 
+3 1 2 
+4 7 8 
+Passo 16: 
+5 1 6 
+3 0 2 
+4 7 8 
+Passo 17: 
+5 1 6 
+0 3 2 
+4 7 8 
+Passo 18: 
+0 1 6 
+5 3 2 
+4 7 8 
+Passo 19: 
+1 0 6 
+5 3 2 
+4 7 8 
+Passo 20: 
+1 3 6 
+5 0 2 
+4 7 8 
+Passo 21: 
+1 3 6 
+5 2 0 
+4 7 8 
+Passo 22: 
+1 3 0 
+5 2 6 
+4 7 8 
+Passo 23: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 24: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 25: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 26: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 27: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 28: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 8 0 
+4 5 2 
+6 7 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 184
+Tempo de Execucao: 2.35033 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 8 0 
+4 5 2 
+6 7 3 
+Passo 1: 
+1 8 2 
+4 5 0 
+6 7 3 
+Passo 2: 
+1 8 2 
+4 5 3 
+6 7 0 
+Passo 3: 
+1 8 2 
+4 5 3 
+6 0 7 
+Passo 4: 
+1 8 2 
+4 5 3 
+0 6 7 
+Passo 5: 
+1 8 2 
+0 5 3 
+4 6 7 
+Passo 6: 
+1 8 2 
+5 0 3 
+4 6 7 
+Passo 7: 
+1 0 2 
+5 8 3 
+4 6 7 
+Passo 8: 
+1 2 0 
+5 8 3 
+4 6 7 
+Passo 9: 
+1 2 3 
+5 8 0 
+4 6 7 
+Passo 10: 
+1 2 3 
+5 0 8 
+4 6 7 
+Passo 11: 
+1 2 3 
+5 6 8 
+4 0 7 
+Passo 12: 
+1 2 3 
+5 6 8 
+4 7 0 
+Passo 13: 
+1 2 3 
+5 6 0 
+4 7 8 
+Passo 14: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 15: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 16: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 17: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 6 4 
+8 1 3 
+5 0 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 765
+Tempo de Execucao: 6.91309 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 6 4 
+8 1 3 
+5 0 2 
+Passo 1: 
+7 6 4 
+8 1 3 
+0 5 2 
+Passo 2: 
+7 6 4 
+0 1 3 
+8 5 2 
+Passo 3: 
+7 6 4 
+1 0 3 
+8 5 2 
+Passo 4: 
+7 0 4 
+1 6 3 
+8 5 2 
+Passo 5: 
+7 4 0 
+1 6 3 
+8 5 2 
+Passo 6: 
+7 4 3 
+1 6 0 
+8 5 2 
+Passo 7: 
+7 4 3 
+1 0 6 
+8 5 2 
+Passo 8: 
+7 4 3 
+0 1 6 
+8 5 2 
+Passo 9: 
+0 4 3 
+7 1 6 
+8 5 2 
+Passo 10: 
+4 0 3 
+7 1 6 
+8 5 2 
+Passo 11: 
+4 1 3 
+7 0 6 
+8 5 2 
+Passo 12: 
+4 1 3 
+7 5 6 
+8 0 2 
+Passo 13: 
+4 1 3 
+7 5 6 
+8 2 0 
+Passo 14: 
+4 1 3 
+7 5 0 
+8 2 6 
+Passo 15: 
+4 1 3 
+7 0 5 
+8 2 6 
+Passo 16: 
+4 1 3 
+7 2 5 
+8 0 6 
+Passo 17: 
+4 1 3 
+7 2 5 
+0 8 6 
+Passo 18: 
+4 1 3 
+0 2 5 
+7 8 6 
+Passo 19: 
+0 1 3 
+4 2 5 
+7 8 6 
+Passo 20: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 8 7 
+5 0 4 
+2 3 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 1602
+Tempo de Execucao: 14.2843 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 8 7 
+5 0 4 
+2 3 6 
+Passo 1: 
+1 8 7 
+5 3 4 
+2 0 6 
+Passo 2: 
+1 8 7 
+5 3 4 
+2 6 0 
+Passo 3: 
+1 8 7 
+5 3 0 
+2 6 4 
+Passo 4: 
+1 8 0 
+5 3 7 
+2 6 4 
+Passo 5: 
+1 0 8 
+5 3 7 
+2 6 4 
+Passo 6: 
+1 3 8 
+5 0 7 
+2 6 4 
+Passo 7: 
+1 3 8 
+5 6 7 
+2 0 4 
+Passo 8: 
+1 3 8 
+5 6 7 
+2 4 0 
+Passo 9: 
+1 3 8 
+5 6 0 
+2 4 7 
+Passo 10: 
+1 3 0 
+5 6 8 
+2 4 7 
+Passo 11: 
+1 0 3 
+5 6 8 
+2 4 7 
+Passo 12: 
+0 1 3 
+5 6 8 
+2 4 7 
+Passo 13: 
+5 1 3 
+0 6 8 
+2 4 7 
+Passo 14: 
+5 1 3 
+2 6 8 
+0 4 7 
+Passo 15: 
+5 1 3 
+2 6 8 
+4 0 7 
+Passo 16: 
+5 1 3 
+2 6 8 
+4 7 0 
+Passo 17: 
+5 1 3 
+2 6 0 
+4 7 8 
+Passo 18: 
+5 1 3 
+2 0 6 
+4 7 8 
+Passo 19: 
+5 1 3 
+0 2 6 
+4 7 8 
+Passo 20: 
+0 1 3 
+5 2 6 
+4 7 8 
+Passo 21: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 22: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 23: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 8 0 
+4 1 7 
+5 6 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 1286
+Tempo de Execucao: 11.2143 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 8 0 
+4 1 7 
+5 6 3 
+Passo 1: 
+2 8 7 
+4 1 0 
+5 6 3 
+Passo 2: 
+2 8 7 
+4 0 1 
+5 6 3 
+Passo 3: 
+2 0 7 
+4 8 1 
+5 6 3 
+Passo 4: 
+0 2 7 
+4 8 1 
+5 6 3 
+Passo 5: 
+4 2 7 
+0 8 1 
+5 6 3 
+Passo 6: 
+4 2 7 
+8 0 1 
+5 6 3 
+Passo 7: 
+4 2 7 
+8 1 0 
+5 6 3 
+Passo 8: 
+4 2 0 
+8 1 7 
+5 6 3 
+Passo 9: 
+4 0 2 
+8 1 7 
+5 6 3 
+Passo 10: 
+4 1 2 
+8 0 7 
+5 6 3 
+Passo 11: 
+4 1 2 
+8 7 0 
+5 6 3 
+Passo 12: 
+4 1 2 
+8 7 3 
+5 6 0 
+Passo 13: 
+4 1 2 
+8 7 3 
+5 0 6 
+Passo 14: 
+4 1 2 
+8 0 3 
+5 7 6 
+Passo 15: 
+4 1 2 
+0 8 3 
+5 7 6 
+Passo 16: 
+4 1 2 
+5 8 3 
+0 7 6 
+Passo 17: 
+4 1 2 
+5 8 3 
+7 0 6 
+Passo 18: 
+4 1 2 
+5 0 3 
+7 8 6 
+Passo 19: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 20: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 8 1 
+3 6 2 
+4 5 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 407
+Tempo de Execucao: 3.38701 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 8 1 
+3 6 2 
+4 5 0 
+Passo 1: 
+7 8 1 
+3 6 2 
+4 0 5 
+Passo 2: 
+7 8 1 
+3 0 2 
+4 6 5 
+Passo 3: 
+7 8 1 
+0 3 2 
+4 6 5 
+Passo 4: 
+0 8 1 
+7 3 2 
+4 6 5 
+Passo 5: 
+8 0 1 
+7 3 2 
+4 6 5 
+Passo 6: 
+8 1 0 
+7 3 2 
+4 6 5 
+Passo 7: 
+8 1 2 
+7 3 0 
+4 6 5 
+Passo 8: 
+8 1 2 
+7 0 3 
+4 6 5 
+Passo 9: 
+8 1 2 
+0 7 3 
+4 6 5 
+Passo 10: 
+0 1 2 
+8 7 3 
+4 6 5 
+Passo 11: 
+1 0 2 
+8 7 3 
+4 6 5 
+Passo 12: 
+1 2 0 
+8 7 3 
+4 6 5 
+Passo 13: 
+1 2 3 
+8 7 0 
+4 6 5 
+Passo 14: 
+1 2 3 
+8 7 5 
+4 6 0 
+Passo 15: 
+1 2 3 
+8 7 5 
+4 0 6 
+Passo 16: 
+1 2 3 
+8 0 5 
+4 7 6 
+Passo 17: 
+1 2 3 
+0 8 5 
+4 7 6 
+Passo 18: 
+1 2 3 
+4 8 5 
+0 7 6 
+Passo 19: 
+1 2 3 
+4 8 5 
+7 0 6 
+Passo 20: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 4 7 
+3 6 2 
+0 8 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 388
+Tempo de Execucao: 3.03473 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 4 7 
+3 6 2 
+0 8 5 
+Passo 1: 
+1 4 7 
+3 6 2 
+8 0 5 
+Passo 2: 
+1 4 7 
+3 0 2 
+8 6 5 
+Passo 3: 
+1 4 7 
+0 3 2 
+8 6 5 
+Passo 4: 
+0 4 7 
+1 3 2 
+8 6 5 
+Passo 5: 
+4 0 7 
+1 3 2 
+8 6 5 
+Passo 6: 
+4 7 0 
+1 3 2 
+8 6 5 
+Passo 7: 
+4 7 2 
+1 3 0 
+8 6 5 
+Passo 8: 
+4 7 2 
+1 0 3 
+8 6 5 
+Passo 9: 
+4 0 2 
+1 7 3 
+8 6 5 
+Passo 10: 
+0 4 2 
+1 7 3 
+8 6 5 
+Passo 11: 
+1 4 2 
+0 7 3 
+8 6 5 
+Passo 12: 
+1 4 2 
+7 0 3 
+8 6 5 
+Passo 13: 
+1 0 2 
+7 4 3 
+8 6 5 
+Passo 14: 
+1 2 0 
+7 4 3 
+8 6 5 
+Passo 15: 
+1 2 3 
+7 4 0 
+8 6 5 
+Passo 16: 
+1 2 3 
+7 4 5 
+8 6 0 
+Passo 17: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 18: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 19: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 2 3 
+4 7 1 
+8 0 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 529
+Tempo de Execucao: 4.47669 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 2 3 
+4 7 1 
+8 0 6 
+Passo 1: 
+5 2 3 
+4 0 1 
+8 7 6 
+Passo 2: 
+5 2 3 
+4 1 0 
+8 7 6 
+Passo 3: 
+5 2 0 
+4 1 3 
+8 7 6 
+Passo 4: 
+5 0 2 
+4 1 3 
+8 7 6 
+Passo 5: 
+5 1 2 
+4 0 3 
+8 7 6 
+Passo 6: 
+5 1 2 
+4 7 3 
+8 0 6 
+Passo 7: 
+5 1 2 
+4 7 3 
+0 8 6 
+Passo 8: 
+5 1 2 
+0 7 3 
+4 8 6 
+Passo 9: 
+0 1 2 
+5 7 3 
+4 8 6 
+Passo 10: 
+1 0 2 
+5 7 3 
+4 8 6 
+Passo 11: 
+1 2 0 
+5 7 3 
+4 8 6 
+Passo 12: 
+1 2 3 
+5 7 0 
+4 8 6 
+Passo 13: 
+1 2 3 
+5 7 6 
+4 8 0 
+Passo 14: 
+1 2 3 
+5 7 6 
+4 0 8 
+Passo 15: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 16: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 17: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 1 3 
+2 6 4 
+7 8 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 345
+Tempo de Execucao: 3.1109 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 1 3 
+2 6 4 
+7 8 0 
+Passo 1: 
+5 1 3 
+2 6 0 
+7 8 4 
+Passo 2: 
+5 1 3 
+2 0 6 
+7 8 4 
+Passo 3: 
+5 1 3 
+0 2 6 
+7 8 4 
+Passo 4: 
+0 1 3 
+5 2 6 
+7 8 4 
+Passo 5: 
+1 0 3 
+5 2 6 
+7 8 4 
+Passo 6: 
+1 2 3 
+5 0 6 
+7 8 4 
+Passo 7: 
+1 2 3 
+0 5 6 
+7 8 4 
+Passo 8: 
+1 2 3 
+7 5 6 
+0 8 4 
+Passo 9: 
+1 2 3 
+7 5 6 
+8 0 4 
+Passo 10: 
+1 2 3 
+7 5 6 
+8 4 0 
+Passo 11: 
+1 2 3 
+7 5 0 
+8 4 6 
+Passo 12: 
+1 2 3 
+7 0 5 
+8 4 6 
+Passo 13: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 14: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 15: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 0 2 
+5 8 6 
+4 7 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 194
+Tempo de Execucao: 1.4868 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 0 2 
+5 8 6 
+4 7 3 
+Passo 1: 
+1 8 2 
+5 0 6 
+4 7 3 
+Passo 2: 
+1 8 2 
+0 5 6 
+4 7 3 
+Passo 3: 
+1 8 2 
+4 5 6 
+0 7 3 
+Passo 4: 
+1 8 2 
+4 5 6 
+7 0 3 
+Passo 5: 
+1 8 2 
+4 0 6 
+7 5 3 
+Passo 6: 
+1 8 2 
+4 6 0 
+7 5 3 
+Passo 7: 
+1 8 2 
+4 6 3 
+7 5 0 
+Passo 8: 
+1 8 2 
+4 6 3 
+7 0 5 
+Passo 9: 
+1 8 2 
+4 0 3 
+7 6 5 
+Passo 10: 
+1 0 2 
+4 8 3 
+7 6 5 
+Passo 11: 
+1 2 0 
+4 8 3 
+7 6 5 
+Passo 12: 
+1 2 3 
+4 8 0 
+7 6 5 
+Passo 13: 
+1 2 3 
+4 8 5 
+7 6 0 
+Passo 14: 
+1 2 3 
+4 8 5 
+7 0 6 
+Passo 15: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+4 7 6 
+0 5 2 
+3 8 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1265
+Tempo de Execucao: 10.1084 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+4 7 6 
+0 5 2 
+3 8 1 
+Passo 1: 
+4 7 6 
+5 0 2 
+3 8 1 
+Passo 2: 
+4 0 6 
+5 7 2 
+3 8 1 
+Passo 3: 
+4 6 0 
+5 7 2 
+3 8 1 
+Passo 4: 
+4 6 2 
+5 7 0 
+3 8 1 
+Passo 5: 
+4 6 2 
+5 7 1 
+3 8 0 
+Passo 6: 
+4 6 2 
+5 7 1 
+3 0 8 
+Passo 7: 
+4 6 2 
+5 7 1 
+0 3 8 
+Passo 8: 
+4 6 2 
+0 7 1 
+5 3 8 
+Passo 9: 
+4 6 2 
+7 0 1 
+5 3 8 
+Passo 10: 
+4 6 2 
+7 1 0 
+5 3 8 
+Passo 11: 
+4 6 0 
+7 1 2 
+5 3 8 
+Passo 12: 
+4 0 6 
+7 1 2 
+5 3 8 
+Passo 13: 
+4 1 6 
+7 0 2 
+5 3 8 
+Passo 14: 
+4 1 6 
+7 3 2 
+5 0 8 
+Passo 15: 
+4 1 6 
+7 3 2 
+0 5 8 
+Passo 16: 
+4 1 6 
+0 3 2 
+7 5 8 
+Passo 17: 
+0 1 6 
+4 3 2 
+7 5 8 
+Passo 18: 
+1 0 6 
+4 3 2 
+7 5 8 
+Passo 19: 
+1 3 6 
+4 0 2 
+7 5 8 
+Passo 20: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 21: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 22: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 23: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 8 2 
+1 7 6 
+3 0 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 468
+Tempo de Execucao: 4.80567 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 8 2 
+1 7 6 
+3 0 4 
+Passo 1: 
+5 8 2 
+1 0 6 
+3 7 4 
+Passo 2: 
+5 0 2 
+1 8 6 
+3 7 4 
+Passo 3: 
+0 5 2 
+1 8 6 
+3 7 4 
+Passo 4: 
+1 5 2 
+0 8 6 
+3 7 4 
+Passo 5: 
+1 5 2 
+3 8 6 
+0 7 4 
+Passo 6: 
+1 5 2 
+3 8 6 
+7 0 4 
+Passo 7: 
+1 5 2 
+3 0 6 
+7 8 4 
+Passo 8: 
+1 5 2 
+0 3 6 
+7 8 4 
+Passo 9: 
+1 5 2 
+7 3 6 
+0 8 4 
+Passo 10: 
+1 5 2 
+7 3 6 
+8 0 4 
+Passo 11: 
+1 5 2 
+7 3 6 
+8 4 0 
+Passo 12: 
+1 5 2 
+7 3 0 
+8 4 6 
+Passo 13: 
+1 5 2 
+7 0 3 
+8 4 6 
+Passo 14: 
+1 5 2 
+7 4 3 
+8 0 6 
+Passo 15: 
+1 5 2 
+7 4 3 
+0 8 6 
+Passo 16: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 17: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 18: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 19: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 0 2 
+6 1 4 
+5 7 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1300
+Tempo de Execucao: 10.2257 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 0 2 
+6 1 4 
+5 7 8 
+Passo 1: 
+3 1 2 
+6 0 4 
+5 7 8 
+Passo 2: 
+3 1 2 
+6 4 0 
+5 7 8 
+Passo 3: 
+3 1 0 
+6 4 2 
+5 7 8 
+Passo 4: 
+3 0 1 
+6 4 2 
+5 7 8 
+Passo 5: 
+3 4 1 
+6 0 2 
+5 7 8 
+Passo 6: 
+3 4 1 
+0 6 2 
+5 7 8 
+Passo 7: 
+0 4 1 
+3 6 2 
+5 7 8 
+Passo 8: 
+4 0 1 
+3 6 2 
+5 7 8 
+Passo 9: 
+4 1 0 
+3 6 2 
+5 7 8 
+Passo 10: 
+4 1 2 
+3 6 0 
+5 7 8 
+Passo 11: 
+4 1 2 
+3 0 6 
+5 7 8 
+Passo 12: 
+4 1 2 
+0 3 6 
+5 7 8 
+Passo 13: 
+4 1 2 
+5 3 6 
+0 7 8 
+Passo 14: 
+4 1 2 
+5 3 6 
+7 0 8 
+Passo 15: 
+4 1 2 
+5 3 6 
+7 8 0 
+Passo 16: 
+4 1 2 
+5 3 0 
+7 8 6 
+Passo 17: 
+4 1 2 
+5 0 3 
+7 8 6 
+Passo 18: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 19: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 20: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 0 1 
+7 5 3 
+8 6 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 480
+Tempo de Execucao: 3.83501 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 0 1 
+7 5 3 
+8 6 4 
+Passo 1: 
+2 1 0 
+7 5 3 
+8 6 4 
+Passo 2: 
+2 1 3 
+7 5 0 
+8 6 4 
+Passo 3: 
+2 1 3 
+7 0 5 
+8 6 4 
+Passo 4: 
+2 0 3 
+7 1 5 
+8 6 4 
+Passo 5: 
+2 3 0 
+7 1 5 
+8 6 4 
+Passo 6: 
+2 3 5 
+7 1 0 
+8 6 4 
+Passo 7: 
+2 3 5 
+7 1 4 
+8 6 0 
+Passo 8: 
+2 3 5 
+7 1 4 
+8 0 6 
+Passo 9: 
+2 3 5 
+7 1 4 
+0 8 6 
+Passo 10: 
+2 3 5 
+0 1 4 
+7 8 6 
+Passo 11: 
+2 3 5 
+1 0 4 
+7 8 6 
+Passo 12: 
+2 3 5 
+1 4 0 
+7 8 6 
+Passo 13: 
+2 3 0 
+1 4 5 
+7 8 6 
+Passo 14: 
+2 0 3 
+1 4 5 
+7 8 6 
+Passo 15: 
+0 2 3 
+1 4 5 
+7 8 6 
+Passo 16: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 1 0 
+5 3 7 
+2 4 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 706
+Tempo de Execucao: 5.46357 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 1 0 
+5 3 7 
+2 4 6 
+Passo 1: 
+8 1 7 
+5 3 0 
+2 4 6 
+Passo 2: 
+8 1 7 
+5 0 3 
+2 4 6 
+Passo 3: 
+8 1 7 
+0 5 3 
+2 4 6 
+Passo 4: 
+0 1 7 
+8 5 3 
+2 4 6 
+Passo 5: 
+1 0 7 
+8 5 3 
+2 4 6 
+Passo 6: 
+1 7 0 
+8 5 3 
+2 4 6 
+Passo 7: 
+1 7 3 
+8 5 0 
+2 4 6 
+Passo 8: 
+1 7 3 
+8 0 5 
+2 4 6 
+Passo 9: 
+1 7 3 
+8 4 5 
+2 0 6 
+Passo 10: 
+1 7 3 
+8 4 5 
+0 2 6 
+Passo 11: 
+1 7 3 
+0 4 5 
+8 2 6 
+Passo 12: 
+1 7 3 
+4 0 5 
+8 2 6 
+Passo 13: 
+1 0 3 
+4 7 5 
+8 2 6 
+Passo 14: 
+0 1 3 
+4 7 5 
+8 2 6 
+Passo 15: 
+4 1 3 
+0 7 5 
+8 2 6 
+Passo 16: 
+4 1 3 
+7 0 5 
+8 2 6 
+Passo 17: 
+4 1 3 
+7 2 5 
+8 0 6 
+Passo 18: 
+4 1 3 
+7 2 5 
+0 8 6 
+Passo 19: 
+4 1 3 
+0 2 5 
+7 8 6 
+Passo 20: 
+0 1 3 
+4 2 5 
+7 8 6 
+Passo 21: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 2 6 
+5 4 7 
+1 3 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 926
+Tempo de Execucao: 7.29987 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 2 6 
+5 4 7 
+1 3 8 
+Passo 1: 
+5 2 6 
+0 4 7 
+1 3 8 
+Passo 2: 
+5 2 6 
+1 4 7 
+0 3 8 
+Passo 3: 
+5 2 6 
+1 4 7 
+3 0 8 
+Passo 4: 
+5 2 6 
+1 0 7 
+3 4 8 
+Passo 5: 
+5 2 6 
+1 7 0 
+3 4 8 
+Passo 6: 
+5 2 0 
+1 7 6 
+3 4 8 
+Passo 7: 
+5 0 2 
+1 7 6 
+3 4 8 
+Passo 8: 
+0 5 2 
+1 7 6 
+3 4 8 
+Passo 9: 
+1 5 2 
+0 7 6 
+3 4 8 
+Passo 10: 
+1 5 2 
+3 7 6 
+0 4 8 
+Passo 11: 
+1 5 2 
+3 7 6 
+4 0 8 
+Passo 12: 
+1 5 2 
+3 0 6 
+4 7 8 
+Passo 13: 
+1 5 2 
+0 3 6 
+4 7 8 
+Passo 14: 
+1 5 2 
+4 3 6 
+0 7 8 
+Passo 15: 
+1 5 2 
+4 3 6 
+7 0 8 
+Passo 16: 
+1 5 2 
+4 3 6 
+7 8 0 
+Passo 17: 
+1 5 2 
+4 3 0 
+7 8 6 
+Passo 18: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 19: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 20: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+4 5 0 
+1 7 2 
+3 8 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 435
+Tempo de Execucao: 3.42661 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+4 5 0 
+1 7 2 
+3 8 6 
+Passo 1: 
+4 0 5 
+1 7 2 
+3 8 6 
+Passo 2: 
+0 4 5 
+1 7 2 
+3 8 6 
+Passo 3: 
+1 4 5 
+0 7 2 
+3 8 6 
+Passo 4: 
+1 4 5 
+7 0 2 
+3 8 6 
+Passo 5: 
+1 0 5 
+7 4 2 
+3 8 6 
+Passo 6: 
+1 5 0 
+7 4 2 
+3 8 6 
+Passo 7: 
+1 5 2 
+7 4 0 
+3 8 6 
+Passo 8: 
+1 5 2 
+7 4 6 
+3 8 0 
+Passo 9: 
+1 5 2 
+7 4 6 
+3 0 8 
+Passo 10: 
+1 5 2 
+7 4 6 
+0 3 8 
+Passo 11: 
+1 5 2 
+0 4 6 
+7 3 8 
+Passo 12: 
+1 5 2 
+4 0 6 
+7 3 8 
+Passo 13: 
+1 5 2 
+4 3 6 
+7 0 8 
+Passo 14: 
+1 5 2 
+4 3 6 
+7 8 0 
+Passo 15: 
+1 5 2 
+4 3 0 
+7 8 6 
+Passo 16: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 17: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 18: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 6 3 
+5 8 2 
+1 7 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 2475
+Tempo de Execucao: 20.2476 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 6 3 
+5 8 2 
+1 7 4 
+Passo 1: 
+5 6 3 
+0 8 2 
+1 7 4 
+Passo 2: 
+5 6 3 
+1 8 2 
+0 7 4 
+Passo 3: 
+5 6 3 
+1 8 2 
+7 0 4 
+Passo 4: 
+5 6 3 
+1 0 2 
+7 8 4 
+Passo 5: 
+5 0 3 
+1 6 2 
+7 8 4 
+Passo 6: 
+5 3 0 
+1 6 2 
+7 8 4 
+Passo 7: 
+5 3 2 
+1 6 0 
+7 8 4 
+Passo 8: 
+5 3 2 
+1 0 6 
+7 8 4 
+Passo 9: 
+5 0 2 
+1 3 6 
+7 8 4 
+Passo 10: 
+0 5 2 
+1 3 6 
+7 8 4 
+Passo 11: 
+1 5 2 
+0 3 6 
+7 8 4 
+Passo 12: 
+1 5 2 
+7 3 6 
+0 8 4 
+Passo 13: 
+1 5 2 
+7 3 6 
+8 0 4 
+Passo 14: 
+1 5 2 
+7 3 6 
+8 4 0 
+Passo 15: 
+1 5 2 
+7 3 0 
+8 4 6 
+Passo 16: 
+1 5 2 
+7 0 3 
+8 4 6 
+Passo 17: 
+1 5 2 
+7 4 3 
+8 0 6 
+Passo 18: 
+1 5 2 
+7 4 3 
+0 8 6 
+Passo 19: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 20: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 21: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 4 8 
+0 7 5 
+2 6 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 777
+Tempo de Execucao: 6.63683 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 4 8 
+0 7 5 
+2 6 3 
+Passo 1: 
+1 4 8 
+7 0 5 
+2 6 3 
+Passo 2: 
+1 0 8 
+7 4 5 
+2 6 3 
+Passo 3: 
+1 8 0 
+7 4 5 
+2 6 3 
+Passo 4: 
+1 8 5 
+7 4 0 
+2 6 3 
+Passo 5: 
+1 8 5 
+7 4 3 
+2 6 0 
+Passo 6: 
+1 8 5 
+7 4 3 
+2 0 6 
+Passo 7: 
+1 8 5 
+7 4 3 
+0 2 6 
+Passo 8: 
+1 8 5 
+0 4 3 
+7 2 6 
+Passo 9: 
+1 8 5 
+4 0 3 
+7 2 6 
+Passo 10: 
+1 8 5 
+4 2 3 
+7 0 6 
+Passo 11: 
+1 8 5 
+4 2 3 
+7 6 0 
+Passo 12: 
+1 8 5 
+4 2 0 
+7 6 3 
+Passo 13: 
+1 8 5 
+4 0 2 
+7 6 3 
+Passo 14: 
+1 0 5 
+4 8 2 
+7 6 3 
+Passo 15: 
+1 5 0 
+4 8 2 
+7 6 3 
+Passo 16: 
+1 5 2 
+4 8 0 
+7 6 3 
+Passo 17: 
+1 5 2 
+4 8 3 
+7 6 0 
+Passo 18: 
+1 5 2 
+4 8 3 
+7 0 6 
+Passo 19: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 20: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 5 0 
+8 4 3 
+2 7 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 582
+Tempo de Execucao: 4.5649 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 5 0 
+8 4 3 
+2 7 6 
+Passo 1: 
+1 5 3 
+8 4 0 
+2 7 6 
+Passo 2: 
+1 5 3 
+8 0 4 
+2 7 6 
+Passo 3: 
+1 5 3 
+0 8 4 
+2 7 6 
+Passo 4: 
+1 5 3 
+2 8 4 
+0 7 6 
+Passo 5: 
+1 5 3 
+2 8 4 
+7 0 6 
+Passo 6: 
+1 5 3 
+2 0 4 
+7 8 6 
+Passo 7: 
+1 5 3 
+0 2 4 
+7 8 6 
+Passo 8: 
+0 5 3 
+1 2 4 
+7 8 6 
+Passo 9: 
+5 0 3 
+1 2 4 
+7 8 6 
+Passo 10: 
+5 2 3 
+1 0 4 
+7 8 6 
+Passo 11: 
+5 2 3 
+1 4 0 
+7 8 6 
+Passo 12: 
+5 2 0 
+1 4 3 
+7 8 6 
+Passo 13: 
+5 0 2 
+1 4 3 
+7 8 6 
+Passo 14: 
+0 5 2 
+1 4 3 
+7 8 6 
+Passo 15: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 16: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 17: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 18: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 3 6 
+8 1 0 
+5 4 7 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 811
+Tempo de Execucao: 6.37508 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 3 6 
+8 1 0 
+5 4 7 
+Passo 1: 
+2 3 6 
+8 1 7 
+5 4 0 
+Passo 2: 
+2 3 6 
+8 1 7 
+5 0 4 
+Passo 3: 
+2 3 6 
+8 0 7 
+5 1 4 
+Passo 4: 
+2 3 6 
+0 8 7 
+5 1 4 
+Passo 5: 
+2 3 6 
+5 8 7 
+0 1 4 
+Passo 6: 
+2 3 6 
+5 8 7 
+1 0 4 
+Passo 7: 
+2 3 6 
+5 8 7 
+1 4 0 
+Passo 8: 
+2 3 6 
+5 8 0 
+1 4 7 
+Passo 9: 
+2 3 6 
+5 0 8 
+1 4 7 
+Passo 10: 
+2 3 6 
+0 5 8 
+1 4 7 
+Passo 11: 
+2 3 6 
+1 5 8 
+0 4 7 
+Passo 12: 
+2 3 6 
+1 5 8 
+4 0 7 
+Passo 13: 
+2 3 6 
+1 5 8 
+4 7 0 
+Passo 14: 
+2 3 6 
+1 5 0 
+4 7 8 
+Passo 15: 
+2 3 0 
+1 5 6 
+4 7 8 
+Passo 16: 
+2 0 3 
+1 5 6 
+4 7 8 
+Passo 17: 
+0 2 3 
+1 5 6 
+4 7 8 
+Passo 18: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 6 0 
+7 3 8 
+4 5 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 402
+Tempo de Execucao: 3.31455 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 6 0 
+7 3 8 
+4 5 2 
+Passo 1: 
+1 0 6 
+7 3 8 
+4 5 2 
+Passo 2: 
+1 3 6 
+7 0 8 
+4 5 2 
+Passo 3: 
+1 3 6 
+0 7 8 
+4 5 2 
+Passo 4: 
+1 3 6 
+4 7 8 
+0 5 2 
+Passo 5: 
+1 3 6 
+4 7 8 
+5 0 2 
+Passo 6: 
+1 3 6 
+4 7 8 
+5 2 0 
+Passo 7: 
+1 3 6 
+4 7 0 
+5 2 8 
+Passo 8: 
+1 3 0 
+4 7 6 
+5 2 8 
+Passo 9: 
+1 0 3 
+4 7 6 
+5 2 8 
+Passo 10: 
+0 1 3 
+4 7 6 
+5 2 8 
+Passo 11: 
+4 1 3 
+0 7 6 
+5 2 8 
+Passo 12: 
+4 1 3 
+7 0 6 
+5 2 8 
+Passo 13: 
+4 1 3 
+7 2 6 
+5 0 8 
+Passo 14: 
+4 1 3 
+7 2 6 
+0 5 8 
+Passo 15: 
+4 1 3 
+0 2 6 
+7 5 8 
+Passo 16: 
+0 1 3 
+4 2 6 
+7 5 8 
+Passo 17: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 4 3 
+1 6 5 
+0 7 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 200
+Tempo de Execucao: 1.51942 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 4 3 
+1 6 5 
+0 7 2 
+Passo 1: 
+8 4 3 
+1 6 5 
+7 0 2 
+Passo 2: 
+8 4 3 
+1 0 5 
+7 6 2 
+Passo 3: 
+8 0 3 
+1 4 5 
+7 6 2 
+Passo 4: 
+0 8 3 
+1 4 5 
+7 6 2 
+Passo 5: 
+1 8 3 
+0 4 5 
+7 6 2 
+Passo 6: 
+1 8 3 
+4 0 5 
+7 6 2 
+Passo 7: 
+1 0 3 
+4 8 5 
+7 6 2 
+Passo 8: 
+1 3 0 
+4 8 5 
+7 6 2 
+Passo 9: 
+1 3 5 
+4 8 0 
+7 6 2 
+Passo 10: 
+1 3 5 
+4 8 2 
+7 6 0 
+Passo 11: 
+1 3 5 
+4 8 2 
+7 0 6 
+Passo 12: 
+1 3 5 
+4 0 2 
+7 8 6 
+Passo 13: 
+1 3 5 
+4 2 0 
+7 8 6 
+Passo 14: 
+1 3 0 
+4 2 5 
+7 8 6 
+Passo 15: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 8 2 
+7 5 1 
+0 6 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 761
+Tempo de Execucao: 5.9584 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 8 2 
+7 5 1 
+0 6 4 
+Passo 1: 
+3 8 2 
+7 5 1 
+6 0 4 
+Passo 2: 
+3 8 2 
+7 0 1 
+6 5 4 
+Passo 3: 
+3 8 2 
+7 1 0 
+6 5 4 
+Passo 4: 
+3 8 2 
+7 1 4 
+6 5 0 
+Passo 5: 
+3 8 2 
+7 1 4 
+6 0 5 
+Passo 6: 
+3 8 2 
+7 1 4 
+0 6 5 
+Passo 7: 
+3 8 2 
+0 1 4 
+7 6 5 
+Passo 8: 
+3 8 2 
+1 0 4 
+7 6 5 
+Passo 9: 
+3 8 2 
+1 4 0 
+7 6 5 
+Passo 10: 
+3 8 0 
+1 4 2 
+7 6 5 
+Passo 11: 
+3 0 8 
+1 4 2 
+7 6 5 
+Passo 12: 
+0 3 8 
+1 4 2 
+7 6 5 
+Passo 13: 
+1 3 8 
+0 4 2 
+7 6 5 
+Passo 14: 
+1 3 8 
+4 0 2 
+7 6 5 
+Passo 15: 
+1 3 8 
+4 2 0 
+7 6 5 
+Passo 16: 
+1 3 0 
+4 2 8 
+7 6 5 
+Passo 17: 
+1 0 3 
+4 2 8 
+7 6 5 
+Passo 18: 
+1 2 3 
+4 0 8 
+7 6 5 
+Passo 19: 
+1 2 3 
+4 6 8 
+7 0 5 
+Passo 20: 
+1 2 3 
+4 6 8 
+7 5 0 
+Passo 21: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 22: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 2 3 
+6 4 8 
+1 0 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 357
+Tempo de Execucao: 2.80895 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 2 3 
+6 4 8 
+1 0 5 
+Passo 1: 
+7 2 3 
+6 4 8 
+0 1 5 
+Passo 2: 
+7 2 3 
+0 4 8 
+6 1 5 
+Passo 3: 
+0 2 3 
+7 4 8 
+6 1 5 
+Passo 4: 
+2 0 3 
+7 4 8 
+6 1 5 
+Passo 5: 
+2 4 3 
+7 0 8 
+6 1 5 
+Passo 6: 
+2 4 3 
+7 1 8 
+6 0 5 
+Passo 7: 
+2 4 3 
+7 1 8 
+0 6 5 
+Passo 8: 
+2 4 3 
+0 1 8 
+7 6 5 
+Passo 9: 
+2 4 3 
+1 0 8 
+7 6 5 
+Passo 10: 
+2 0 3 
+1 4 8 
+7 6 5 
+Passo 11: 
+0 2 3 
+1 4 8 
+7 6 5 
+Passo 12: 
+1 2 3 
+0 4 8 
+7 6 5 
+Passo 13: 
+1 2 3 
+4 0 8 
+7 6 5 
+Passo 14: 
+1 2 3 
+4 6 8 
+7 0 5 
+Passo 15: 
+1 2 3 
+4 6 8 
+7 5 0 
+Passo 16: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 17: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 1 2 
+4 0 8 
+5 7 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 189
+Tempo de Execucao: 1.46496 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 1 2 
+4 0 8 
+5 7 6 
+Passo 1: 
+3 1 2 
+4 8 0 
+5 7 6 
+Passo 2: 
+3 1 0 
+4 8 2 
+5 7 6 
+Passo 3: 
+3 0 1 
+4 8 2 
+5 7 6 
+Passo 4: 
+0 3 1 
+4 8 2 
+5 7 6 
+Passo 5: 
+4 3 1 
+0 8 2 
+5 7 6 
+Passo 6: 
+4 3 1 
+5 8 2 
+0 7 6 
+Passo 7: 
+4 3 1 
+5 8 2 
+7 0 6 
+Passo 8: 
+4 3 1 
+5 0 2 
+7 8 6 
+Passo 9: 
+4 0 1 
+5 3 2 
+7 8 6 
+Passo 10: 
+4 1 0 
+5 3 2 
+7 8 6 
+Passo 11: 
+4 1 2 
+5 3 0 
+7 8 6 
+Passo 12: 
+4 1 2 
+5 0 3 
+7 8 6 
+Passo 13: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 14: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 15: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 16: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 5 3 
+1 2 6 
+4 0 7 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 347
+Tempo de Execucao: 2.64723 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 5 3 
+1 2 6 
+4 0 7 
+Passo 1: 
+8 5 3 
+1 2 6 
+0 4 7 
+Passo 2: 
+8 5 3 
+0 2 6 
+1 4 7 
+Passo 3: 
+8 5 3 
+2 0 6 
+1 4 7 
+Passo 4: 
+8 0 3 
+2 5 6 
+1 4 7 
+Passo 5: 
+0 8 3 
+2 5 6 
+1 4 7 
+Passo 6: 
+2 8 3 
+0 5 6 
+1 4 7 
+Passo 7: 
+2 8 3 
+1 5 6 
+0 4 7 
+Passo 8: 
+2 8 3 
+1 5 6 
+4 0 7 
+Passo 9: 
+2 8 3 
+1 5 6 
+4 7 0 
+Passo 10: 
+2 8 3 
+1 5 0 
+4 7 6 
+Passo 11: 
+2 8 3 
+1 0 5 
+4 7 6 
+Passo 12: 
+2 0 3 
+1 8 5 
+4 7 6 
+Passo 13: 
+0 2 3 
+1 8 5 
+4 7 6 
+Passo 14: 
+1 2 3 
+0 8 5 
+4 7 6 
+Passo 15: 
+1 2 3 
+4 8 5 
+0 7 6 
+Passo 16: 
+1 2 3 
+4 8 5 
+7 0 6 
+Passo 17: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 0 8 
+6 1 3 
+4 7 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 325
+Tempo de Execucao: 2.52561 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 0 8 
+6 1 3 
+4 7 5 
+Passo 1: 
+0 2 8 
+6 1 3 
+4 7 5 
+Passo 2: 
+6 2 8 
+0 1 3 
+4 7 5 
+Passo 3: 
+6 2 8 
+1 0 3 
+4 7 5 
+Passo 4: 
+6 2 8 
+1 3 0 
+4 7 5 
+Passo 5: 
+6 2 0 
+1 3 8 
+4 7 5 
+Passo 6: 
+6 0 2 
+1 3 8 
+4 7 5 
+Passo 7: 
+0 6 2 
+1 3 8 
+4 7 5 
+Passo 8: 
+1 6 2 
+0 3 8 
+4 7 5 
+Passo 9: 
+1 6 2 
+4 3 8 
+0 7 5 
+Passo 10: 
+1 6 2 
+4 3 8 
+7 0 5 
+Passo 11: 
+1 6 2 
+4 3 8 
+7 5 0 
+Passo 12: 
+1 6 2 
+4 3 0 
+7 5 8 
+Passo 13: 
+1 6 2 
+4 0 3 
+7 5 8 
+Passo 14: 
+1 0 2 
+4 6 3 
+7 5 8 
+Passo 15: 
+1 2 0 
+4 6 3 
+7 5 8 
+Passo 16: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 17: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 6 7 
+1 2 8 
+4 5 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 305
+Tempo de Execucao: 2.34698 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 6 7 
+1 2 8 
+4 5 0 
+Passo 1: 
+3 6 7 
+1 2 0 
+4 5 8 
+Passo 2: 
+3 6 0 
+1 2 7 
+4 5 8 
+Passo 3: 
+3 0 6 
+1 2 7 
+4 5 8 
+Passo 4: 
+0 3 6 
+1 2 7 
+4 5 8 
+Passo 5: 
+1 3 6 
+0 2 7 
+4 5 8 
+Passo 6: 
+1 3 6 
+2 0 7 
+4 5 8 
+Passo 7: 
+1 3 6 
+2 7 0 
+4 5 8 
+Passo 8: 
+1 3 6 
+2 7 8 
+4 5 0 
+Passo 9: 
+1 3 6 
+2 7 8 
+4 0 5 
+Passo 10: 
+1 3 6 
+2 0 8 
+4 7 5 
+Passo 11: 
+1 3 6 
+0 2 8 
+4 7 5 
+Passo 12: 
+1 3 6 
+4 2 8 
+0 7 5 
+Passo 13: 
+1 3 6 
+4 2 8 
+7 0 5 
+Passo 14: 
+1 3 6 
+4 2 8 
+7 5 0 
+Passo 15: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 16: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 17: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 3 6 
+1 2 8 
+4 7 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 10
+Estados Avaliados: 11
+Tempo de Execucao: 0.091116 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 3 6 
+1 2 8 
+4 7 5 
+Passo 1: 
+1 3 6 
+0 2 8 
+4 7 5 
+Passo 2: 
+1 3 6 
+4 2 8 
+0 7 5 
+Passo 3: 
+1 3 6 
+4 2 8 
+7 0 5 
+Passo 4: 
+1 3 6 
+4 2 8 
+7 5 0 
+Passo 5: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 6: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 7: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 8: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 9: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 10: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+4 8 6 
+5 0 7 
+1 3 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2662
+Tempo de Execucao: 21.4843 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+4 8 6 
+5 0 7 
+1 3 2 
+Passo 1: 
+4 8 6 
+5 7 0 
+1 3 2 
+Passo 2: 
+4 8 6 
+5 7 2 
+1 3 0 
+Passo 3: 
+4 8 6 
+5 7 2 
+1 0 3 
+Passo 4: 
+4 8 6 
+5 0 2 
+1 7 3 
+Passo 5: 
+4 0 6 
+5 8 2 
+1 7 3 
+Passo 6: 
+4 6 0 
+5 8 2 
+1 7 3 
+Passo 7: 
+4 6 2 
+5 8 0 
+1 7 3 
+Passo 8: 
+4 6 2 
+5 0 8 
+1 7 3 
+Passo 9: 
+4 0 2 
+5 6 8 
+1 7 3 
+Passo 10: 
+0 4 2 
+5 6 8 
+1 7 3 
+Passo 11: 
+5 4 2 
+0 6 8 
+1 7 3 
+Passo 12: 
+5 4 2 
+1 6 8 
+0 7 3 
+Passo 13: 
+5 4 2 
+1 6 8 
+7 0 3 
+Passo 14: 
+5 4 2 
+1 0 8 
+7 6 3 
+Passo 15: 
+5 4 2 
+1 8 0 
+7 6 3 
+Passo 16: 
+5 4 2 
+1 8 3 
+7 6 0 
+Passo 17: 
+5 4 2 
+1 8 3 
+7 0 6 
+Passo 18: 
+5 4 2 
+1 0 3 
+7 8 6 
+Passo 19: 
+5 0 2 
+1 4 3 
+7 8 6 
+Passo 20: 
+0 5 2 
+1 4 3 
+7 8 6 
+Passo 21: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 22: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 23: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 24: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 25: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 2 0 
+1 8 6 
+3 4 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 1325
+Tempo de Execucao: 11.0396 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 2 0 
+1 8 6 
+3 4 5 
+Passo 1: 
+7 0 2 
+1 8 6 
+3 4 5 
+Passo 2: 
+0 7 2 
+1 8 6 
+3 4 5 
+Passo 3: 
+1 7 2 
+0 8 6 
+3 4 5 
+Passo 4: 
+1 7 2 
+8 0 6 
+3 4 5 
+Passo 5: 
+1 7 2 
+8 4 6 
+3 0 5 
+Passo 6: 
+1 7 2 
+8 4 6 
+0 3 5 
+Passo 7: 
+1 7 2 
+0 4 6 
+8 3 5 
+Passo 8: 
+1 7 2 
+4 0 6 
+8 3 5 
+Passo 9: 
+1 0 2 
+4 7 6 
+8 3 5 
+Passo 10: 
+0 1 2 
+4 7 6 
+8 3 5 
+Passo 11: 
+4 1 2 
+0 7 6 
+8 3 5 
+Passo 12: 
+4 1 2 
+7 0 6 
+8 3 5 
+Passo 13: 
+4 1 2 
+7 3 6 
+8 0 5 
+Passo 14: 
+4 1 2 
+7 3 6 
+8 5 0 
+Passo 15: 
+4 1 2 
+7 3 0 
+8 5 6 
+Passo 16: 
+4 1 2 
+7 0 3 
+8 5 6 
+Passo 17: 
+4 1 2 
+7 5 3 
+8 0 6 
+Passo 18: 
+4 1 2 
+7 5 3 
+0 8 6 
+Passo 19: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 20: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+4 0 7 
+1 3 2 
+5 8 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 86
+Tempo de Execucao: 0.640262 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+4 0 7 
+1 3 2 
+5 8 6 
+Passo 1: 
+4 7 0 
+1 3 2 
+5 8 6 
+Passo 2: 
+4 7 2 
+1 3 0 
+5 8 6 
+Passo 3: 
+4 7 2 
+1 0 3 
+5 8 6 
+Passo 4: 
+4 0 2 
+1 7 3 
+5 8 6 
+Passo 5: 
+0 4 2 
+1 7 3 
+5 8 6 
+Passo 6: 
+1 4 2 
+0 7 3 
+5 8 6 
+Passo 7: 
+1 4 2 
+7 0 3 
+5 8 6 
+Passo 8: 
+1 0 2 
+7 4 3 
+5 8 6 
+Passo 9: 
+1 2 0 
+7 4 3 
+5 8 6 
+Passo 10: 
+1 2 3 
+7 4 0 
+5 8 6 
+Passo 11: 
+1 2 3 
+7 4 6 
+5 8 0 
+Passo 12: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 13: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 14: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 15: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 16: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 17: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 4 3 
+0 5 8 
+7 6 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 411
+Tempo de Execucao: 3.49247 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 4 3 
+0 5 8 
+7 6 2 
+Passo 1: 
+1 4 3 
+5 0 8 
+7 6 2 
+Passo 2: 
+1 0 3 
+5 4 8 
+7 6 2 
+Passo 3: 
+0 1 3 
+5 4 8 
+7 6 2 
+Passo 4: 
+5 1 3 
+0 4 8 
+7 6 2 
+Passo 5: 
+5 1 3 
+4 0 8 
+7 6 2 
+Passo 6: 
+5 1 3 
+4 6 8 
+7 0 2 
+Passo 7: 
+5 1 3 
+4 6 8 
+7 2 0 
+Passo 8: 
+5 1 3 
+4 6 0 
+7 2 8 
+Passo 9: 
+5 1 3 
+4 0 6 
+7 2 8 
+Passo 10: 
+5 1 3 
+4 2 6 
+7 0 8 
+Passo 11: 
+5 1 3 
+4 2 6 
+0 7 8 
+Passo 12: 
+5 1 3 
+0 2 6 
+4 7 8 
+Passo 13: 
+0 1 3 
+5 2 6 
+4 7 8 
+Passo 14: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 15: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 16: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 17: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 3 6 
+5 8 4 
+0 2 7 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 586
+Tempo de Execucao: 4.62476 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 3 6 
+5 8 4 
+0 2 7 
+Passo 1: 
+1 3 6 
+5 8 4 
+2 0 7 
+Passo 2: 
+1 3 6 
+5 8 4 
+2 7 0 
+Passo 3: 
+1 3 6 
+5 8 0 
+2 7 4 
+Passo 4: 
+1 3 6 
+5 0 8 
+2 7 4 
+Passo 5: 
+1 3 6 
+5 7 8 
+2 0 4 
+Passo 6: 
+1 3 6 
+5 7 8 
+0 2 4 
+Passo 7: 
+1 3 6 
+0 7 8 
+5 2 4 
+Passo 8: 
+1 3 6 
+7 0 8 
+5 2 4 
+Passo 9: 
+1 3 6 
+7 2 8 
+5 0 4 
+Passo 10: 
+1 3 6 
+7 2 8 
+5 4 0 
+Passo 11: 
+1 3 6 
+7 2 0 
+5 4 8 
+Passo 12: 
+1 3 0 
+7 2 6 
+5 4 8 
+Passo 13: 
+1 0 3 
+7 2 6 
+5 4 8 
+Passo 14: 
+1 2 3 
+7 0 6 
+5 4 8 
+Passo 15: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 16: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 17: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 18: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 1 6 
+4 0 8 
+7 5 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 334
+Tempo de Execucao: 2.60249 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 1 6 
+4 0 8 
+7 5 2 
+Passo 1: 
+3 0 6 
+4 1 8 
+7 5 2 
+Passo 2: 
+0 3 6 
+4 1 8 
+7 5 2 
+Passo 3: 
+4 3 6 
+0 1 8 
+7 5 2 
+Passo 4: 
+4 3 6 
+7 1 8 
+0 5 2 
+Passo 5: 
+4 3 6 
+7 1 8 
+5 0 2 
+Passo 6: 
+4 3 6 
+7 1 8 
+5 2 0 
+Passo 7: 
+4 3 6 
+7 1 0 
+5 2 8 
+Passo 8: 
+4 3 0 
+7 1 6 
+5 2 8 
+Passo 9: 
+4 0 3 
+7 1 6 
+5 2 8 
+Passo 10: 
+4 1 3 
+7 0 6 
+5 2 8 
+Passo 11: 
+4 1 3 
+7 2 6 
+5 0 8 
+Passo 12: 
+4 1 3 
+7 2 6 
+0 5 8 
+Passo 13: 
+4 1 3 
+0 2 6 
+7 5 8 
+Passo 14: 
+0 1 3 
+4 2 6 
+7 5 8 
+Passo 15: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 16: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 17: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 0 5 
+1 4 3 
+7 2 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 17
+Estados Avaliados: 172
+Tempo de Execucao: 1.30736 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 0 5 
+1 4 3 
+7 2 6 
+Passo 1: 
+0 8 5 
+1 4 3 
+7 2 6 
+Passo 2: 
+1 8 5 
+0 4 3 
+7 2 6 
+Passo 3: 
+1 8 5 
+4 0 3 
+7 2 6 
+Passo 4: 
+1 8 5 
+4 2 3 
+7 0 6 
+Passo 5: 
+1 8 5 
+4 2 3 
+7 6 0 
+Passo 6: 
+1 8 5 
+4 2 0 
+7 6 3 
+Passo 7: 
+1 8 5 
+4 0 2 
+7 6 3 
+Passo 8: 
+1 0 5 
+4 8 2 
+7 6 3 
+Passo 9: 
+1 5 0 
+4 8 2 
+7 6 3 
+Passo 10: 
+1 5 2 
+4 8 0 
+7 6 3 
+Passo 11: 
+1 5 2 
+4 8 3 
+7 6 0 
+Passo 12: 
+1 5 2 
+4 8 3 
+7 0 6 
+Passo 13: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 14: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 15: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 0 2 
+8 7 3 
+4 6 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 11
+Estados Avaliados: 14
+Tempo de Execucao: 0.117581 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 0 2 
+8 7 3 
+4 6 5 
+Passo 1: 
+1 2 0 
+8 7 3 
+4 6 5 
+Passo 2: 
+1 2 3 
+8 7 0 
+4 6 5 
+Passo 3: 
+1 2 3 
+8 7 5 
+4 6 0 
+Passo 4: 
+1 2 3 
+8 7 5 
+4 0 6 
+Passo 5: 
+1 2 3 
+8 0 5 
+4 7 6 
+Passo 6: 
+1 2 3 
+0 8 5 
+4 7 6 
+Passo 7: 
+1 2 3 
+4 8 5 
+0 7 6 
+Passo 8: 
+1 2 3 
+4 8 5 
+7 0 6 
+Passo 9: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 10: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 11: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 8 1 
+4 7 3 
+2 6 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 118
+Tempo de Execucao: 0.880691 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 8 1 
+4 7 3 
+2 6 0 
+Passo 1: 
+5 8 1 
+4 7 3 
+2 0 6 
+Passo 2: 
+5 8 1 
+4 0 3 
+2 7 6 
+Passo 3: 
+5 0 1 
+4 8 3 
+2 7 6 
+Passo 4: 
+0 5 1 
+4 8 3 
+2 7 6 
+Passo 5: 
+4 5 1 
+0 8 3 
+2 7 6 
+Passo 6: 
+4 5 1 
+2 8 3 
+0 7 6 
+Passo 7: 
+4 5 1 
+2 8 3 
+7 0 6 
+Passo 8: 
+4 5 1 
+2 0 3 
+7 8 6 
+Passo 9: 
+4 0 1 
+2 5 3 
+7 8 6 
+Passo 10: 
+4 1 0 
+2 5 3 
+7 8 6 
+Passo 11: 
+4 1 3 
+2 5 0 
+7 8 6 
+Passo 12: 
+4 1 3 
+2 0 5 
+7 8 6 
+Passo 13: 
+4 1 3 
+0 2 5 
+7 8 6 
+Passo 14: 
+0 1 3 
+4 2 5 
+7 8 6 
+Passo 15: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 4 1 
+2 0 3 
+7 8 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 577
+Tempo de Execucao: 4.44963 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 4 1 
+2 0 3 
+7 8 5 
+Passo 1: 
+6 0 1 
+2 4 3 
+7 8 5 
+Passo 2: 
+6 1 0 
+2 4 3 
+7 8 5 
+Passo 3: 
+6 1 3 
+2 4 0 
+7 8 5 
+Passo 4: 
+6 1 3 
+2 0 4 
+7 8 5 
+Passo 5: 
+6 1 3 
+0 2 4 
+7 8 5 
+Passo 6: 
+0 1 3 
+6 2 4 
+7 8 5 
+Passo 7: 
+1 0 3 
+6 2 4 
+7 8 5 
+Passo 8: 
+1 2 3 
+6 0 4 
+7 8 5 
+Passo 9: 
+1 2 3 
+0 6 4 
+7 8 5 
+Passo 10: 
+1 2 3 
+7 6 4 
+0 8 5 
+Passo 11: 
+1 2 3 
+7 6 4 
+8 0 5 
+Passo 12: 
+1 2 3 
+7 0 4 
+8 6 5 
+Passo 13: 
+1 2 3 
+7 4 0 
+8 6 5 
+Passo 14: 
+1 2 3 
+7 4 5 
+8 6 0 
+Passo 15: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 16: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 17: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 1 7 
+4 8 3 
+5 2 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2367
+Tempo de Execucao: 19.2998 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 1 7 
+4 8 3 
+5 2 0 
+Passo 1: 
+6 1 7 
+4 8 3 
+5 0 2 
+Passo 2: 
+6 1 7 
+4 8 3 
+0 5 2 
+Passo 3: 
+6 1 7 
+0 8 3 
+4 5 2 
+Passo 4: 
+0 1 7 
+6 8 3 
+4 5 2 
+Passo 5: 
+1 0 7 
+6 8 3 
+4 5 2 
+Passo 6: 
+1 8 7 
+6 0 3 
+4 5 2 
+Passo 7: 
+1 8 7 
+6 3 0 
+4 5 2 
+Passo 8: 
+1 8 0 
+6 3 7 
+4 5 2 
+Passo 9: 
+1 0 8 
+6 3 7 
+4 5 2 
+Passo 10: 
+1 3 8 
+6 0 7 
+4 5 2 
+Passo 11: 
+1 3 8 
+6 7 0 
+4 5 2 
+Passo 12: 
+1 3 8 
+6 7 2 
+4 5 0 
+Passo 13: 
+1 3 8 
+6 7 2 
+4 0 5 
+Passo 14: 
+1 3 8 
+6 0 2 
+4 7 5 
+Passo 15: 
+1 3 8 
+6 2 0 
+4 7 5 
+Passo 16: 
+1 3 0 
+6 2 8 
+4 7 5 
+Passo 17: 
+1 0 3 
+6 2 8 
+4 7 5 
+Passo 18: 
+1 2 3 
+6 0 8 
+4 7 5 
+Passo 19: 
+1 2 3 
+0 6 8 
+4 7 5 
+Passo 20: 
+1 2 3 
+4 6 8 
+0 7 5 
+Passo 21: 
+1 2 3 
+4 6 8 
+7 0 5 
+Passo 22: 
+1 2 3 
+4 6 8 
+7 5 0 
+Passo 23: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 1 5 
+3 8 7 
+6 4 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 726
+Tempo de Execucao: 6.05648 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 1 5 
+3 8 7 
+6 4 2 
+Passo 1: 
+1 0 5 
+3 8 7 
+6 4 2 
+Passo 2: 
+1 8 5 
+3 0 7 
+6 4 2 
+Passo 3: 
+1 8 5 
+0 3 7 
+6 4 2 
+Passo 4: 
+1 8 5 
+6 3 7 
+0 4 2 
+Passo 5: 
+1 8 5 
+6 3 7 
+4 0 2 
+Passo 6: 
+1 8 5 
+6 0 7 
+4 3 2 
+Passo 7: 
+1 8 5 
+6 7 0 
+4 3 2 
+Passo 8: 
+1 8 5 
+6 7 2 
+4 3 0 
+Passo 9: 
+1 8 5 
+6 7 2 
+4 0 3 
+Passo 10: 
+1 8 5 
+6 0 2 
+4 7 3 
+Passo 11: 
+1 8 5 
+0 6 2 
+4 7 3 
+Passo 12: 
+1 8 5 
+4 6 2 
+0 7 3 
+Passo 13: 
+1 8 5 
+4 6 2 
+7 0 3 
+Passo 14: 
+1 8 5 
+4 0 2 
+7 6 3 
+Passo 15: 
+1 0 5 
+4 8 2 
+7 6 3 
+Passo 16: 
+1 5 0 
+4 8 2 
+7 6 3 
+Passo 17: 
+1 5 2 
+4 8 0 
+7 6 3 
+Passo 18: 
+1 5 2 
+4 8 3 
+7 6 0 
+Passo 19: 
+1 5 2 
+4 8 3 
+7 0 6 
+Passo 20: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 21: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 8 2 
+6 4 3 
+0 1 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 289
+Tempo de Execucao: 2.27124 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 8 2 
+6 4 3 
+0 1 5 
+Passo 1: 
+7 8 2 
+0 4 3 
+6 1 5 
+Passo 2: 
+0 8 2 
+7 4 3 
+6 1 5 
+Passo 3: 
+8 0 2 
+7 4 3 
+6 1 5 
+Passo 4: 
+8 4 2 
+7 0 3 
+6 1 5 
+Passo 5: 
+8 4 2 
+7 1 3 
+6 0 5 
+Passo 6: 
+8 4 2 
+7 1 3 
+0 6 5 
+Passo 7: 
+8 4 2 
+0 1 3 
+7 6 5 
+Passo 8: 
+0 4 2 
+8 1 3 
+7 6 5 
+Passo 9: 
+4 0 2 
+8 1 3 
+7 6 5 
+Passo 10: 
+4 1 2 
+8 0 3 
+7 6 5 
+Passo 11: 
+4 1 2 
+0 8 3 
+7 6 5 
+Passo 12: 
+0 1 2 
+4 8 3 
+7 6 5 
+Passo 13: 
+1 0 2 
+4 8 3 
+7 6 5 
+Passo 14: 
+1 2 0 
+4 8 3 
+7 6 5 
+Passo 15: 
+1 2 3 
+4 8 0 
+7 6 5 
+Passo 16: 
+1 2 3 
+4 8 5 
+7 6 0 
+Passo 17: 
+1 2 3 
+4 8 5 
+7 0 6 
+Passo 18: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 0 8 
+7 4 3 
+5 2 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 27
+Estados Avaliados: 3032
+Tempo de Execucao: 25.5466 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 0 8 
+7 4 3 
+5 2 1 
+Passo 1: 
+6 4 8 
+7 0 3 
+5 2 1 
+Passo 2: 
+6 4 8 
+7 3 0 
+5 2 1 
+Passo 3: 
+6 4 0 
+7 3 8 
+5 2 1 
+Passo 4: 
+6 0 4 
+7 3 8 
+5 2 1 
+Passo 5: 
+6 3 4 
+7 0 8 
+5 2 1 
+Passo 6: 
+6 3 4 
+7 2 8 
+5 0 1 
+Passo 7: 
+6 3 4 
+7 2 8 
+5 1 0 
+Passo 8: 
+6 3 4 
+7 2 0 
+5 1 8 
+Passo 9: 
+6 3 4 
+7 0 2 
+5 1 8 
+Passo 10: 
+6 3 4 
+7 1 2 
+5 0 8 
+Passo 11: 
+6 3 4 
+7 1 2 
+0 5 8 
+Passo 12: 
+6 3 4 
+0 1 2 
+7 5 8 
+Passo 13: 
+6 3 4 
+1 0 2 
+7 5 8 
+Passo 14: 
+6 0 4 
+1 3 2 
+7 5 8 
+Passo 15: 
+6 4 0 
+1 3 2 
+7 5 8 
+Passo 16: 
+6 4 2 
+1 3 0 
+7 5 8 
+Passo 17: 
+6 4 2 
+1 0 3 
+7 5 8 
+Passo 18: 
+6 0 2 
+1 4 3 
+7 5 8 
+Passo 19: 
+0 6 2 
+1 4 3 
+7 5 8 
+Passo 20: 
+1 6 2 
+0 4 3 
+7 5 8 
+Passo 21: 
+1 6 2 
+4 0 3 
+7 5 8 
+Passo 22: 
+1 0 2 
+4 6 3 
+7 5 8 
+Passo 23: 
+1 2 0 
+4 6 3 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 6 0 
+7 5 8 
+Passo 25: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 27: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 4 0 
+7 6 2 
+8 3 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 120
+Tempo de Execucao: 1.26919 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 4 0 
+7 6 2 
+8 3 1 
+Passo 1: 
+5 4 2 
+7 6 0 
+8 3 1 
+Passo 2: 
+5 4 2 
+7 0 6 
+8 3 1 
+Passo 3: 
+5 4 2 
+7 3 6 
+8 0 1 
+Passo 4: 
+5 4 2 
+7 3 6 
+8 1 0 
+Passo 5: 
+5 4 2 
+7 3 0 
+8 1 6 
+Passo 6: 
+5 4 2 
+7 0 3 
+8 1 6 
+Passo 7: 
+5 4 2 
+7 1 3 
+8 0 6 
+Passo 8: 
+5 4 2 
+7 1 3 
+0 8 6 
+Passo 9: 
+5 4 2 
+0 1 3 
+7 8 6 
+Passo 10: 
+5 4 2 
+1 0 3 
+7 8 6 
+Passo 11: 
+5 0 2 
+1 4 3 
+7 8 6 
+Passo 12: 
+0 5 2 
+1 4 3 
+7 8 6 
+Passo 13: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 14: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 15: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 16: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 6 1 
+8 7 0 
+2 4 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 333
+Tempo de Execucao: 2.59628 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 6 1 
+8 7 0 
+2 4 3 
+Passo 1: 
+5 6 1 
+8 0 7 
+2 4 3 
+Passo 2: 
+5 6 1 
+0 8 7 
+2 4 3 
+Passo 3: 
+5 6 1 
+2 8 7 
+0 4 3 
+Passo 4: 
+5 6 1 
+2 8 7 
+4 0 3 
+Passo 5: 
+5 6 1 
+2 0 7 
+4 8 3 
+Passo 6: 
+5 6 1 
+2 7 0 
+4 8 3 
+Passo 7: 
+5 6 1 
+2 7 3 
+4 8 0 
+Passo 8: 
+5 6 1 
+2 7 3 
+4 0 8 
+Passo 9: 
+5 6 1 
+2 0 3 
+4 7 8 
+Passo 10: 
+5 0 1 
+2 6 3 
+4 7 8 
+Passo 11: 
+5 1 0 
+2 6 3 
+4 7 8 
+Passo 12: 
+5 1 3 
+2 6 0 
+4 7 8 
+Passo 13: 
+5 1 3 
+2 0 6 
+4 7 8 
+Passo 14: 
+5 1 3 
+0 2 6 
+4 7 8 
+Passo 15: 
+0 1 3 
+5 2 6 
+4 7 8 
+Passo 16: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 17: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 18: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 19: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 6 7 
+4 2 0 
+3 5 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1071
+Tempo de Execucao: 9.60812 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 6 7 
+4 2 0 
+3 5 8 
+Passo 1: 
+1 6 7 
+4 0 2 
+3 5 8 
+Passo 2: 
+1 0 7 
+4 6 2 
+3 5 8 
+Passo 3: 
+1 7 0 
+4 6 2 
+3 5 8 
+Passo 4: 
+1 7 2 
+4 6 0 
+3 5 8 
+Passo 5: 
+1 7 2 
+4 0 6 
+3 5 8 
+Passo 6: 
+1 7 2 
+4 5 6 
+3 0 8 
+Passo 7: 
+1 7 2 
+4 5 6 
+0 3 8 
+Passo 8: 
+1 7 2 
+0 5 6 
+4 3 8 
+Passo 9: 
+1 7 2 
+5 0 6 
+4 3 8 
+Passo 10: 
+1 7 2 
+5 3 6 
+4 0 8 
+Passo 11: 
+1 7 2 
+5 3 6 
+4 8 0 
+Passo 12: 
+1 7 2 
+5 3 0 
+4 8 6 
+Passo 13: 
+1 7 2 
+5 0 3 
+4 8 6 
+Passo 14: 
+1 0 2 
+5 7 3 
+4 8 6 
+Passo 15: 
+1 2 0 
+5 7 3 
+4 8 6 
+Passo 16: 
+1 2 3 
+5 7 0 
+4 8 6 
+Passo 17: 
+1 2 3 
+5 7 6 
+4 8 0 
+Passo 18: 
+1 2 3 
+5 7 6 
+4 0 8 
+Passo 19: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 20: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 3 6 
+4 7 2 
+1 0 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 320
+Tempo de Execucao: 2.56107 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 3 6 
+4 7 2 
+1 0 8 
+Passo 1: 
+5 3 6 
+4 0 2 
+1 7 8 
+Passo 2: 
+5 3 6 
+4 2 0 
+1 7 8 
+Passo 3: 
+5 3 0 
+4 2 6 
+1 7 8 
+Passo 4: 
+5 0 3 
+4 2 6 
+1 7 8 
+Passo 5: 
+5 2 3 
+4 0 6 
+1 7 8 
+Passo 6: 
+5 2 3 
+0 4 6 
+1 7 8 
+Passo 7: 
+5 2 3 
+1 4 6 
+0 7 8 
+Passo 8: 
+5 2 3 
+1 4 6 
+7 0 8 
+Passo 9: 
+5 2 3 
+1 4 6 
+7 8 0 
+Passo 10: 
+5 2 3 
+1 4 0 
+7 8 6 
+Passo 11: 
+5 2 0 
+1 4 3 
+7 8 6 
+Passo 12: 
+5 0 2 
+1 4 3 
+7 8 6 
+Passo 13: 
+0 5 2 
+1 4 3 
+7 8 6 
+Passo 14: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 15: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 16: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 17: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 8 7 
+4 2 6 
+1 3 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 7235
+Tempo de Execucao: 63.1338 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 8 7 
+4 2 6 
+1 3 5 
+Passo 1: 
+8 0 7 
+4 2 6 
+1 3 5 
+Passo 2: 
+8 2 7 
+4 0 6 
+1 3 5 
+Passo 3: 
+8 2 7 
+4 3 6 
+1 0 5 
+Passo 4: 
+8 2 7 
+4 3 6 
+1 5 0 
+Passo 5: 
+8 2 7 
+4 3 0 
+1 5 6 
+Passo 6: 
+8 2 7 
+4 0 3 
+1 5 6 
+Passo 7: 
+8 2 7 
+4 5 3 
+1 0 6 
+Passo 8: 
+8 2 7 
+4 5 3 
+0 1 6 
+Passo 9: 
+8 2 7 
+0 5 3 
+4 1 6 
+Passo 10: 
+0 2 7 
+8 5 3 
+4 1 6 
+Passo 11: 
+2 0 7 
+8 5 3 
+4 1 6 
+Passo 12: 
+2 7 0 
+8 5 3 
+4 1 6 
+Passo 13: 
+2 7 3 
+8 5 0 
+4 1 6 
+Passo 14: 
+2 7 3 
+8 0 5 
+4 1 6 
+Passo 15: 
+2 7 3 
+8 1 5 
+4 0 6 
+Passo 16: 
+2 7 3 
+8 1 5 
+0 4 6 
+Passo 17: 
+2 7 3 
+0 1 5 
+8 4 6 
+Passo 18: 
+2 7 3 
+1 0 5 
+8 4 6 
+Passo 19: 
+2 0 3 
+1 7 5 
+8 4 6 
+Passo 20: 
+0 2 3 
+1 7 5 
+8 4 6 
+Passo 21: 
+1 2 3 
+0 7 5 
+8 4 6 
+Passo 22: 
+1 2 3 
+7 0 5 
+8 4 6 
+Passo 23: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 24: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 25: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 26: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 27: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 28: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 2 0 
+5 4 3 
+8 6 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 313
+Tempo de Execucao: 2.39521 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 2 0 
+5 4 3 
+8 6 1 
+Passo 1: 
+7 2 3 
+5 4 0 
+8 6 1 
+Passo 2: 
+7 2 3 
+5 4 1 
+8 6 0 
+Passo 3: 
+7 2 3 
+5 4 1 
+8 0 6 
+Passo 4: 
+7 2 3 
+5 0 1 
+8 4 6 
+Passo 5: 
+7 2 3 
+5 1 0 
+8 4 6 
+Passo 6: 
+7 2 0 
+5 1 3 
+8 4 6 
+Passo 7: 
+7 0 2 
+5 1 3 
+8 4 6 
+Passo 8: 
+7 1 2 
+5 0 3 
+8 4 6 
+Passo 9: 
+7 1 2 
+0 5 3 
+8 4 6 
+Passo 10: 
+0 1 2 
+7 5 3 
+8 4 6 
+Passo 11: 
+1 0 2 
+7 5 3 
+8 4 6 
+Passo 12: 
+1 5 2 
+7 0 3 
+8 4 6 
+Passo 13: 
+1 5 2 
+7 4 3 
+8 0 6 
+Passo 14: 
+1 5 2 
+7 4 3 
+0 8 6 
+Passo 15: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 16: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 17: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 18: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 3 0 
+6 7 1 
+8 2 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 6208
+Tempo de Execucao: 54.3353 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 3 0 
+6 7 1 
+8 2 4 
+Passo 1: 
+5 0 3 
+6 7 1 
+8 2 4 
+Passo 2: 
+5 7 3 
+6 0 1 
+8 2 4 
+Passo 3: 
+5 7 3 
+0 6 1 
+8 2 4 
+Passo 4: 
+5 7 3 
+8 6 1 
+0 2 4 
+Passo 5: 
+5 7 3 
+8 6 1 
+2 0 4 
+Passo 6: 
+5 7 3 
+8 0 1 
+2 6 4 
+Passo 7: 
+5 7 3 
+8 1 0 
+2 6 4 
+Passo 8: 
+5 7 3 
+8 1 4 
+2 6 0 
+Passo 9: 
+5 7 3 
+8 1 4 
+2 0 6 
+Passo 10: 
+5 7 3 
+8 1 4 
+0 2 6 
+Passo 11: 
+5 7 3 
+0 1 4 
+8 2 6 
+Passo 12: 
+0 7 3 
+5 1 4 
+8 2 6 
+Passo 13: 
+7 0 3 
+5 1 4 
+8 2 6 
+Passo 14: 
+7 1 3 
+5 0 4 
+8 2 6 
+Passo 15: 
+7 1 3 
+5 2 4 
+8 0 6 
+Passo 16: 
+7 1 3 
+5 2 4 
+0 8 6 
+Passo 17: 
+7 1 3 
+0 2 4 
+5 8 6 
+Passo 18: 
+0 1 3 
+7 2 4 
+5 8 6 
+Passo 19: 
+1 0 3 
+7 2 4 
+5 8 6 
+Passo 20: 
+1 2 3 
+7 0 4 
+5 8 6 
+Passo 21: 
+1 2 3 
+7 4 0 
+5 8 6 
+Passo 22: 
+1 2 3 
+7 4 6 
+5 8 0 
+Passo 23: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 24: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 25: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 26: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 27: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 28: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 7 2 
+8 3 6 
+4 0 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 19
+Estados Avaliados: 169
+Tempo de Execucao: 1.2758 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 7 2 
+8 3 6 
+4 0 1 
+Passo 1: 
+5 7 2 
+8 3 6 
+4 1 0 
+Passo 2: 
+5 7 2 
+8 3 0 
+4 1 6 
+Passo 3: 
+5 7 2 
+8 0 3 
+4 1 6 
+Passo 4: 
+5 7 2 
+8 1 3 
+4 0 6 
+Passo 5: 
+5 7 2 
+8 1 3 
+0 4 6 
+Passo 6: 
+5 7 2 
+0 1 3 
+8 4 6 
+Passo 7: 
+5 7 2 
+1 0 3 
+8 4 6 
+Passo 8: 
+5 0 2 
+1 7 3 
+8 4 6 
+Passo 9: 
+0 5 2 
+1 7 3 
+8 4 6 
+Passo 10: 
+1 5 2 
+0 7 3 
+8 4 6 
+Passo 11: 
+1 5 2 
+7 0 3 
+8 4 6 
+Passo 12: 
+1 5 2 
+7 4 3 
+8 0 6 
+Passo 13: 
+1 5 2 
+7 4 3 
+0 8 6 
+Passo 14: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 15: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 16: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 17: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 7 8 
+1 4 6 
+5 0 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 977
+Tempo de Execucao: 7.70592 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 7 8 
+1 4 6 
+5 0 2 
+Passo 1: 
+3 7 8 
+1 0 6 
+5 4 2 
+Passo 2: 
+3 0 8 
+1 7 6 
+5 4 2 
+Passo 3: 
+3 8 0 
+1 7 6 
+5 4 2 
+Passo 4: 
+3 8 6 
+1 7 0 
+5 4 2 
+Passo 5: 
+3 8 6 
+1 0 7 
+5 4 2 
+Passo 6: 
+3 0 6 
+1 8 7 
+5 4 2 
+Passo 7: 
+0 3 6 
+1 8 7 
+5 4 2 
+Passo 8: 
+1 3 6 
+0 8 7 
+5 4 2 
+Passo 9: 
+1 3 6 
+5 8 7 
+0 4 2 
+Passo 10: 
+1 3 6 
+5 8 7 
+4 0 2 
+Passo 11: 
+1 3 6 
+5 0 7 
+4 8 2 
+Passo 12: 
+1 3 6 
+5 7 0 
+4 8 2 
+Passo 13: 
+1 3 6 
+5 7 2 
+4 8 0 
+Passo 14: 
+1 3 6 
+5 7 2 
+4 0 8 
+Passo 15: 
+1 3 6 
+5 0 2 
+4 7 8 
+Passo 16: 
+1 3 6 
+5 2 0 
+4 7 8 
+Passo 17: 
+1 3 0 
+5 2 6 
+4 7 8 
+Passo 18: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 19: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 20: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 4 5 
+8 6 3 
+2 0 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 383
+Tempo de Execucao: 3.15141 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 4 5 
+8 6 3 
+2 0 1 
+Passo 1: 
+7 4 5 
+8 0 3 
+2 6 1 
+Passo 2: 
+7 4 5 
+8 3 0 
+2 6 1 
+Passo 3: 
+7 4 5 
+8 3 1 
+2 6 0 
+Passo 4: 
+7 4 5 
+8 3 1 
+2 0 6 
+Passo 5: 
+7 4 5 
+8 3 1 
+0 2 6 
+Passo 6: 
+7 4 5 
+0 3 1 
+8 2 6 
+Passo 7: 
+0 4 5 
+7 3 1 
+8 2 6 
+Passo 8: 
+4 0 5 
+7 3 1 
+8 2 6 
+Passo 9: 
+4 3 5 
+7 0 1 
+8 2 6 
+Passo 10: 
+4 3 5 
+7 1 0 
+8 2 6 
+Passo 11: 
+4 3 0 
+7 1 5 
+8 2 6 
+Passo 12: 
+4 0 3 
+7 1 5 
+8 2 6 
+Passo 13: 
+4 1 3 
+7 0 5 
+8 2 6 
+Passo 14: 
+4 1 3 
+7 2 5 
+8 0 6 
+Passo 15: 
+4 1 3 
+7 2 5 
+0 8 6 
+Passo 16: 
+4 1 3 
+0 2 5 
+7 8 6 
+Passo 17: 
+0 1 3 
+4 2 5 
+7 8 6 
+Passo 18: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 4 1 
+8 2 5 
+3 7 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 159
+Tempo de Execucao: 1.22774 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 4 1 
+8 2 5 
+3 7 6 
+Passo 1: 
+4 0 1 
+8 2 5 
+3 7 6 
+Passo 2: 
+4 1 0 
+8 2 5 
+3 7 6 
+Passo 3: 
+4 1 5 
+8 2 0 
+3 7 6 
+Passo 4: 
+4 1 5 
+8 0 2 
+3 7 6 
+Passo 5: 
+4 1 5 
+0 8 2 
+3 7 6 
+Passo 6: 
+4 1 5 
+3 8 2 
+0 7 6 
+Passo 7: 
+4 1 5 
+3 8 2 
+7 0 6 
+Passo 8: 
+4 1 5 
+3 0 2 
+7 8 6 
+Passo 9: 
+4 1 5 
+0 3 2 
+7 8 6 
+Passo 10: 
+0 1 5 
+4 3 2 
+7 8 6 
+Passo 11: 
+1 0 5 
+4 3 2 
+7 8 6 
+Passo 12: 
+1 3 5 
+4 0 2 
+7 8 6 
+Passo 13: 
+1 3 5 
+4 2 0 
+7 8 6 
+Passo 14: 
+1 3 0 
+4 2 5 
+7 8 6 
+Passo 15: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 1 7 
+2 3 6 
+8 4 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 253
+Tempo de Execucao: 1.91128 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 1 7 
+2 3 6 
+8 4 0 
+Passo 1: 
+5 1 7 
+2 3 0 
+8 4 6 
+Passo 2: 
+5 1 7 
+2 0 3 
+8 4 6 
+Passo 3: 
+5 0 7 
+2 1 3 
+8 4 6 
+Passo 4: 
+0 5 7 
+2 1 3 
+8 4 6 
+Passo 5: 
+2 5 7 
+0 1 3 
+8 4 6 
+Passo 6: 
+2 5 7 
+1 0 3 
+8 4 6 
+Passo 7: 
+2 0 7 
+1 5 3 
+8 4 6 
+Passo 8: 
+2 7 0 
+1 5 3 
+8 4 6 
+Passo 9: 
+2 7 3 
+1 5 0 
+8 4 6 
+Passo 10: 
+2 7 3 
+1 0 5 
+8 4 6 
+Passo 11: 
+2 0 3 
+1 7 5 
+8 4 6 
+Passo 12: 
+0 2 3 
+1 7 5 
+8 4 6 
+Passo 13: 
+1 2 3 
+0 7 5 
+8 4 6 
+Passo 14: 
+1 2 3 
+7 0 5 
+8 4 6 
+Passo 15: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 16: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 17: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 3 4 
+8 2 1 
+5 7 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 28
+Estados Avaliados: 5282
+Tempo de Execucao: 51.6769 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 3 4 
+8 2 1 
+5 7 0 
+Passo 1: 
+6 3 4 
+8 2 1 
+5 0 7 
+Passo 2: 
+6 3 4 
+8 0 1 
+5 2 7 
+Passo 3: 
+6 0 4 
+8 3 1 
+5 2 7 
+Passo 4: 
+6 4 0 
+8 3 1 
+5 2 7 
+Passo 5: 
+6 4 1 
+8 3 0 
+5 2 7 
+Passo 6: 
+6 4 1 
+8 0 3 
+5 2 7 
+Passo 7: 
+6 4 1 
+0 8 3 
+5 2 7 
+Passo 8: 
+0 4 1 
+6 8 3 
+5 2 7 
+Passo 9: 
+4 0 1 
+6 8 3 
+5 2 7 
+Passo 10: 
+4 1 0 
+6 8 3 
+5 2 7 
+Passo 11: 
+4 1 3 
+6 8 0 
+5 2 7 
+Passo 12: 
+4 1 3 
+6 0 8 
+5 2 7 
+Passo 13: 
+4 1 3 
+0 6 8 
+5 2 7 
+Passo 14: 
+4 1 3 
+5 6 8 
+0 2 7 
+Passo 15: 
+4 1 3 
+5 6 8 
+2 0 7 
+Passo 16: 
+4 1 3 
+5 6 8 
+2 7 0 
+Passo 17: 
+4 1 3 
+5 6 0 
+2 7 8 
+Passo 18: 
+4 1 3 
+5 0 6 
+2 7 8 
+Passo 19: 
+4 1 3 
+0 5 6 
+2 7 8 
+Passo 20: 
+4 1 3 
+2 5 6 
+0 7 8 
+Passo 21: 
+4 1 3 
+2 5 6 
+7 0 8 
+Passo 22: 
+4 1 3 
+2 0 6 
+7 5 8 
+Passo 23: 
+4 1 3 
+0 2 6 
+7 5 8 
+Passo 24: 
+0 1 3 
+4 2 6 
+7 5 8 
+Passo 25: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 26: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 27: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 28: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 0 1 
+5 7 6 
+4 8 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 1085
+Tempo de Execucao: 8.5008 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 0 1 
+5 7 6 
+4 8 3 
+Passo 1: 
+2 7 1 
+5 0 6 
+4 8 3 
+Passo 2: 
+2 7 1 
+5 6 0 
+4 8 3 
+Passo 3: 
+2 7 1 
+5 6 3 
+4 8 0 
+Passo 4: 
+2 7 1 
+5 6 3 
+4 0 8 
+Passo 5: 
+2 7 1 
+5 6 3 
+0 4 8 
+Passo 6: 
+2 7 1 
+0 6 3 
+5 4 8 
+Passo 7: 
+0 7 1 
+2 6 3 
+5 4 8 
+Passo 8: 
+7 0 1 
+2 6 3 
+5 4 8 
+Passo 9: 
+7 1 0 
+2 6 3 
+5 4 8 
+Passo 10: 
+7 1 3 
+2 6 0 
+5 4 8 
+Passo 11: 
+7 1 3 
+2 0 6 
+5 4 8 
+Passo 12: 
+7 1 3 
+0 2 6 
+5 4 8 
+Passo 13: 
+0 1 3 
+7 2 6 
+5 4 8 
+Passo 14: 
+1 0 3 
+7 2 6 
+5 4 8 
+Passo 15: 
+1 2 3 
+7 0 6 
+5 4 8 
+Passo 16: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 17: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 18: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 8 0 
+6 3 1 
+2 5 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 206
+Tempo de Execucao: 1.64159 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 8 0 
+6 3 1 
+2 5 4 
+Passo 1: 
+7 8 1 
+6 3 0 
+2 5 4 
+Passo 2: 
+7 8 1 
+6 0 3 
+2 5 4 
+Passo 3: 
+7 0 1 
+6 8 3 
+2 5 4 
+Passo 4: 
+7 1 0 
+6 8 3 
+2 5 4 
+Passo 5: 
+7 1 3 
+6 8 0 
+2 5 4 
+Passo 6: 
+7 1 3 
+6 0 8 
+2 5 4 
+Passo 7: 
+7 1 3 
+0 6 8 
+2 5 4 
+Passo 8: 
+7 1 3 
+2 6 8 
+0 5 4 
+Passo 9: 
+7 1 3 
+2 6 8 
+5 0 4 
+Passo 10: 
+7 1 3 
+2 6 8 
+5 4 0 
+Passo 11: 
+7 1 3 
+2 6 0 
+5 4 8 
+Passo 12: 
+7 1 3 
+2 0 6 
+5 4 8 
+Passo 13: 
+7 1 3 
+0 2 6 
+5 4 8 
+Passo 14: 
+0 1 3 
+7 2 6 
+5 4 8 
+Passo 15: 
+1 0 3 
+7 2 6 
+5 4 8 
+Passo 16: 
+1 2 3 
+7 0 6 
+5 4 8 
+Passo 17: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 18: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 19: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 2 4 
+3 7 0 
+5 1 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 100
+Tempo de Execucao: 0.751452 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 2 4 
+3 7 0 
+5 1 8 
+Passo 1: 
+6 2 0 
+3 7 4 
+5 1 8 
+Passo 2: 
+6 0 2 
+3 7 4 
+5 1 8 
+Passo 3: 
+0 6 2 
+3 7 4 
+5 1 8 
+Passo 4: 
+3 6 2 
+0 7 4 
+5 1 8 
+Passo 5: 
+3 6 2 
+7 0 4 
+5 1 8 
+Passo 6: 
+3 6 2 
+7 1 4 
+5 0 8 
+Passo 7: 
+3 6 2 
+7 1 4 
+0 5 8 
+Passo 8: 
+3 6 2 
+0 1 4 
+7 5 8 
+Passo 9: 
+3 6 2 
+1 0 4 
+7 5 8 
+Passo 10: 
+3 6 2 
+1 4 0 
+7 5 8 
+Passo 11: 
+3 6 0 
+1 4 2 
+7 5 8 
+Passo 12: 
+3 0 6 
+1 4 2 
+7 5 8 
+Passo 13: 
+0 3 6 
+1 4 2 
+7 5 8 
+Passo 14: 
+1 3 6 
+0 4 2 
+7 5 8 
+Passo 15: 
+1 3 6 
+4 0 2 
+7 5 8 
+Passo 16: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 17: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 18: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 19: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 5 4 
+8 3 6 
+0 2 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 304
+Tempo de Execucao: 2.28484 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 5 4 
+8 3 6 
+0 2 1 
+Passo 1: 
+7 5 4 
+8 3 6 
+2 0 1 
+Passo 2: 
+7 5 4 
+8 3 6 
+2 1 0 
+Passo 3: 
+7 5 4 
+8 3 0 
+2 1 6 
+Passo 4: 
+7 5 4 
+8 0 3 
+2 1 6 
+Passo 5: 
+7 0 4 
+8 5 3 
+2 1 6 
+Passo 6: 
+7 4 0 
+8 5 3 
+2 1 6 
+Passo 7: 
+7 4 3 
+8 5 0 
+2 1 6 
+Passo 8: 
+7 4 3 
+8 0 5 
+2 1 6 
+Passo 9: 
+7 4 3 
+8 1 5 
+2 0 6 
+Passo 10: 
+7 4 3 
+8 1 5 
+0 2 6 
+Passo 11: 
+7 4 3 
+0 1 5 
+8 2 6 
+Passo 12: 
+0 4 3 
+7 1 5 
+8 2 6 
+Passo 13: 
+4 0 3 
+7 1 5 
+8 2 6 
+Passo 14: 
+4 1 3 
+7 0 5 
+8 2 6 
+Passo 15: 
+4 1 3 
+7 2 5 
+8 0 6 
+Passo 16: 
+4 1 3 
+7 2 5 
+0 8 6 
+Passo 17: 
+4 1 3 
+0 2 5 
+7 8 6 
+Passo 18: 
+0 1 3 
+4 2 5 
+7 8 6 
+Passo 19: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 8 4 
+5 7 1 
+0 6 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 777
+Tempo de Execucao: 6.04988 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 8 4 
+5 7 1 
+0 6 2 
+Passo 1: 
+3 8 4 
+0 7 1 
+5 6 2 
+Passo 2: 
+0 8 4 
+3 7 1 
+5 6 2 
+Passo 3: 
+8 0 4 
+3 7 1 
+5 6 2 
+Passo 4: 
+8 4 0 
+3 7 1 
+5 6 2 
+Passo 5: 
+8 4 1 
+3 7 0 
+5 6 2 
+Passo 6: 
+8 4 1 
+3 7 2 
+5 6 0 
+Passo 7: 
+8 4 1 
+3 7 2 
+5 0 6 
+Passo 8: 
+8 4 1 
+3 0 2 
+5 7 6 
+Passo 9: 
+8 4 1 
+0 3 2 
+5 7 6 
+Passo 10: 
+0 4 1 
+8 3 2 
+5 7 6 
+Passo 11: 
+4 0 1 
+8 3 2 
+5 7 6 
+Passo 12: 
+4 1 0 
+8 3 2 
+5 7 6 
+Passo 13: 
+4 1 2 
+8 3 0 
+5 7 6 
+Passo 14: 
+4 1 2 
+8 0 3 
+5 7 6 
+Passo 15: 
+4 1 2 
+0 8 3 
+5 7 6 
+Passo 16: 
+4 1 2 
+5 8 3 
+0 7 6 
+Passo 17: 
+4 1 2 
+5 8 3 
+7 0 6 
+Passo 18: 
+4 1 2 
+5 0 3 
+7 8 6 
+Passo 19: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 20: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 6 2 
+8 7 1 
+0 3 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 1304
+Tempo de Execucao: 10.3821 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 6 2 
+8 7 1 
+0 3 4 
+Passo 1: 
+5 6 2 
+0 7 1 
+8 3 4 
+Passo 2: 
+5 6 2 
+7 0 1 
+8 3 4 
+Passo 3: 
+5 6 2 
+7 1 0 
+8 3 4 
+Passo 4: 
+5 6 2 
+7 1 4 
+8 3 0 
+Passo 5: 
+5 6 2 
+7 1 4 
+8 0 3 
+Passo 6: 
+5 6 2 
+7 1 4 
+0 8 3 
+Passo 7: 
+5 6 2 
+0 1 4 
+7 8 3 
+Passo 8: 
+5 6 2 
+1 0 4 
+7 8 3 
+Passo 9: 
+5 0 2 
+1 6 4 
+7 8 3 
+Passo 10: 
+0 5 2 
+1 6 4 
+7 8 3 
+Passo 11: 
+1 5 2 
+0 6 4 
+7 8 3 
+Passo 12: 
+1 5 2 
+7 6 4 
+0 8 3 
+Passo 13: 
+1 5 2 
+7 6 4 
+8 0 3 
+Passo 14: 
+1 5 2 
+7 0 4 
+8 6 3 
+Passo 15: 
+1 5 2 
+7 4 0 
+8 6 3 
+Passo 16: 
+1 5 2 
+7 4 3 
+8 6 0 
+Passo 17: 
+1 5 2 
+7 4 3 
+8 0 6 
+Passo 18: 
+1 5 2 
+7 4 3 
+0 8 6 
+Passo 19: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 20: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 21: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 2 4 
+6 5 8 
+0 7 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2893
+Tempo de Execucao: 23.93 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 2 4 
+6 5 8 
+0 7 1 
+Passo 1: 
+3 2 4 
+6 5 8 
+7 0 1 
+Passo 2: 
+3 2 4 
+6 0 8 
+7 5 1 
+Passo 3: 
+3 2 4 
+0 6 8 
+7 5 1 
+Passo 4: 
+3 2 4 
+7 6 8 
+0 5 1 
+Passo 5: 
+3 2 4 
+7 6 8 
+5 0 1 
+Passo 6: 
+3 2 4 
+7 6 8 
+5 1 0 
+Passo 7: 
+3 2 4 
+7 6 0 
+5 1 8 
+Passo 8: 
+3 2 0 
+7 6 4 
+5 1 8 
+Passo 9: 
+3 0 2 
+7 6 4 
+5 1 8 
+Passo 10: 
+3 6 2 
+7 0 4 
+5 1 8 
+Passo 11: 
+3 6 2 
+7 1 4 
+5 0 8 
+Passo 12: 
+3 6 2 
+7 1 4 
+0 5 8 
+Passo 13: 
+3 6 2 
+0 1 4 
+7 5 8 
+Passo 14: 
+3 6 2 
+1 0 4 
+7 5 8 
+Passo 15: 
+3 6 2 
+1 4 0 
+7 5 8 
+Passo 16: 
+3 6 0 
+1 4 2 
+7 5 8 
+Passo 17: 
+3 0 6 
+1 4 2 
+7 5 8 
+Passo 18: 
+0 3 6 
+1 4 2 
+7 5 8 
+Passo 19: 
+1 3 6 
+0 4 2 
+7 5 8 
+Passo 20: 
+1 3 6 
+4 0 2 
+7 5 8 
+Passo 21: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 22: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 23: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 5 1 
+6 8 4 
+2 0 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 684
+Tempo de Execucao: 5.80605 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 5 1 
+6 8 4 
+2 0 3 
+Passo 1: 
+7 5 1 
+6 0 4 
+2 8 3 
+Passo 2: 
+7 5 1 
+6 4 0 
+2 8 3 
+Passo 3: 
+7 5 1 
+6 4 3 
+2 8 0 
+Passo 4: 
+7 5 1 
+6 4 3 
+2 0 8 
+Passo 5: 
+7 5 1 
+6 0 3 
+2 4 8 
+Passo 6: 
+7 5 1 
+0 6 3 
+2 4 8 
+Passo 7: 
+0 5 1 
+7 6 3 
+2 4 8 
+Passo 8: 
+5 0 1 
+7 6 3 
+2 4 8 
+Passo 9: 
+5 1 0 
+7 6 3 
+2 4 8 
+Passo 10: 
+5 1 3 
+7 6 0 
+2 4 8 
+Passo 11: 
+5 1 3 
+7 0 6 
+2 4 8 
+Passo 12: 
+5 1 3 
+0 7 6 
+2 4 8 
+Passo 13: 
+5 1 3 
+2 7 6 
+0 4 8 
+Passo 14: 
+5 1 3 
+2 7 6 
+4 0 8 
+Passo 15: 
+5 1 3 
+2 0 6 
+4 7 8 
+Passo 16: 
+5 1 3 
+0 2 6 
+4 7 8 
+Passo 17: 
+0 1 3 
+5 2 6 
+4 7 8 
+Passo 18: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 19: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 20: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 5 2 
+0 8 1 
+4 6 7 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1362
+Tempo de Execucao: 11.0383 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 5 2 
+0 8 1 
+4 6 7 
+Passo 1: 
+3 5 2 
+8 0 1 
+4 6 7 
+Passo 2: 
+3 5 2 
+8 1 0 
+4 6 7 
+Passo 3: 
+3 5 2 
+8 1 7 
+4 6 0 
+Passo 4: 
+3 5 2 
+8 1 7 
+4 0 6 
+Passo 5: 
+3 5 2 
+8 1 7 
+0 4 6 
+Passo 6: 
+3 5 2 
+0 1 7 
+8 4 6 
+Passo 7: 
+3 5 2 
+1 0 7 
+8 4 6 
+Passo 8: 
+3 5 2 
+1 7 0 
+8 4 6 
+Passo 9: 
+3 5 0 
+1 7 2 
+8 4 6 
+Passo 10: 
+3 0 5 
+1 7 2 
+8 4 6 
+Passo 11: 
+0 3 5 
+1 7 2 
+8 4 6 
+Passo 12: 
+1 3 5 
+0 7 2 
+8 4 6 
+Passo 13: 
+1 3 5 
+7 0 2 
+8 4 6 
+Passo 14: 
+1 3 5 
+7 2 0 
+8 4 6 
+Passo 15: 
+1 3 0 
+7 2 5 
+8 4 6 
+Passo 16: 
+1 0 3 
+7 2 5 
+8 4 6 
+Passo 17: 
+1 2 3 
+7 0 5 
+8 4 6 
+Passo 18: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 19: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 20: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 0 6 
+7 1 3 
+5 2 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2522
+Tempo de Execucao: 20.4846 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 0 6 
+7 1 3 
+5 2 4 
+Passo 1: 
+8 1 6 
+7 0 3 
+5 2 4 
+Passo 2: 
+8 1 6 
+7 3 0 
+5 2 4 
+Passo 3: 
+8 1 6 
+7 3 4 
+5 2 0 
+Passo 4: 
+8 1 6 
+7 3 4 
+5 0 2 
+Passo 5: 
+8 1 6 
+7 3 4 
+0 5 2 
+Passo 6: 
+8 1 6 
+0 3 4 
+7 5 2 
+Passo 7: 
+0 1 6 
+8 3 4 
+7 5 2 
+Passo 8: 
+1 0 6 
+8 3 4 
+7 5 2 
+Passo 9: 
+1 3 6 
+8 0 4 
+7 5 2 
+Passo 10: 
+1 3 6 
+0 8 4 
+7 5 2 
+Passo 11: 
+1 3 6 
+7 8 4 
+0 5 2 
+Passo 12: 
+1 3 6 
+7 8 4 
+5 0 2 
+Passo 13: 
+1 3 6 
+7 0 4 
+5 8 2 
+Passo 14: 
+1 3 6 
+7 4 0 
+5 8 2 
+Passo 15: 
+1 3 6 
+7 4 2 
+5 8 0 
+Passo 16: 
+1 3 6 
+7 4 2 
+5 0 8 
+Passo 17: 
+1 3 6 
+7 4 2 
+0 5 8 
+Passo 18: 
+1 3 6 
+0 4 2 
+7 5 8 
+Passo 19: 
+1 3 6 
+4 0 2 
+7 5 8 
+Passo 20: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 21: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 22: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 23: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 5 8 
+4 1 0 
+6 3 7 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 21
+Estados Avaliados: 210
+Tempo de Execucao: 1.88686 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 5 8 
+4 1 0 
+6 3 7 
+Passo 1: 
+2 5 8 
+4 1 7 
+6 3 0 
+Passo 2: 
+2 5 8 
+4 1 7 
+6 0 3 
+Passo 3: 
+2 5 8 
+4 1 7 
+0 6 3 
+Passo 4: 
+2 5 8 
+0 1 7 
+4 6 3 
+Passo 5: 
+2 5 8 
+1 0 7 
+4 6 3 
+Passo 6: 
+2 5 8 
+1 7 0 
+4 6 3 
+Passo 7: 
+2 5 8 
+1 7 3 
+4 6 0 
+Passo 8: 
+2 5 8 
+1 7 3 
+4 0 6 
+Passo 9: 
+2 5 8 
+1 0 3 
+4 7 6 
+Passo 10: 
+2 0 8 
+1 5 3 
+4 7 6 
+Passo 11: 
+2 8 0 
+1 5 3 
+4 7 6 
+Passo 12: 
+2 8 3 
+1 5 0 
+4 7 6 
+Passo 13: 
+2 8 3 
+1 0 5 
+4 7 6 
+Passo 14: 
+2 0 3 
+1 8 5 
+4 7 6 
+Passo 15: 
+0 2 3 
+1 8 5 
+4 7 6 
+Passo 16: 
+1 2 3 
+0 8 5 
+4 7 6 
+Passo 17: 
+1 2 3 
+4 8 5 
+0 7 6 
+Passo 18: 
+1 2 3 
+4 8 5 
+7 0 6 
+Passo 19: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 0 2 
+1 8 6 
+3 4 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1450
+Tempo de Execucao: 11.5519 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 0 2 
+1 8 6 
+3 4 5 
+Passo 1: 
+0 7 2 
+1 8 6 
+3 4 5 
+Passo 2: 
+1 7 2 
+0 8 6 
+3 4 5 
+Passo 3: 
+1 7 2 
+8 0 6 
+3 4 5 
+Passo 4: 
+1 7 2 
+8 4 6 
+3 0 5 
+Passo 5: 
+1 7 2 
+8 4 6 
+0 3 5 
+Passo 6: 
+1 7 2 
+0 4 6 
+8 3 5 
+Passo 7: 
+1 7 2 
+4 0 6 
+8 3 5 
+Passo 8: 
+1 0 2 
+4 7 6 
+8 3 5 
+Passo 9: 
+0 1 2 
+4 7 6 
+8 3 5 
+Passo 10: 
+4 1 2 
+0 7 6 
+8 3 5 
+Passo 11: 
+4 1 2 
+7 0 6 
+8 3 5 
+Passo 12: 
+4 1 2 
+7 3 6 
+8 0 5 
+Passo 13: 
+4 1 2 
+7 3 6 
+8 5 0 
+Passo 14: 
+4 1 2 
+7 3 0 
+8 5 6 
+Passo 15: 
+4 1 2 
+7 0 3 
+8 5 6 
+Passo 16: 
+4 1 2 
+7 5 3 
+8 0 6 
+Passo 17: 
+4 1 2 
+7 5 3 
+0 8 6 
+Passo 18: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 19: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 20: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 1 5 
+3 8 0 
+6 7 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 2824
+Tempo de Execucao: 23.2783 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 1 5 
+3 8 0 
+6 7 4 
+Passo 1: 
+2 1 5 
+3 0 8 
+6 7 4 
+Passo 2: 
+2 1 5 
+0 3 8 
+6 7 4 
+Passo 3: 
+0 1 5 
+2 3 8 
+6 7 4 
+Passo 4: 
+1 0 5 
+2 3 8 
+6 7 4 
+Passo 5: 
+1 3 5 
+2 0 8 
+6 7 4 
+Passo 6: 
+1 3 5 
+2 7 8 
+6 0 4 
+Passo 7: 
+1 3 5 
+2 7 8 
+0 6 4 
+Passo 8: 
+1 3 5 
+0 7 8 
+2 6 4 
+Passo 9: 
+1 3 5 
+7 0 8 
+2 6 4 
+Passo 10: 
+1 3 5 
+7 6 8 
+2 0 4 
+Passo 11: 
+1 3 5 
+7 6 8 
+2 4 0 
+Passo 12: 
+1 3 5 
+7 6 0 
+2 4 8 
+Passo 13: 
+1 3 5 
+7 0 6 
+2 4 8 
+Passo 14: 
+1 3 5 
+7 4 6 
+2 0 8 
+Passo 15: 
+1 3 5 
+7 4 6 
+0 2 8 
+Passo 16: 
+1 3 5 
+0 4 6 
+7 2 8 
+Passo 17: 
+1 3 5 
+4 0 6 
+7 2 8 
+Passo 18: 
+1 3 5 
+4 2 6 
+7 0 8 
+Passo 19: 
+1 3 5 
+4 2 6 
+7 8 0 
+Passo 20: 
+1 3 5 
+4 2 0 
+7 8 6 
+Passo 21: 
+1 3 0 
+4 2 5 
+7 8 6 
+Passo 22: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 8 6 
+4 7 0 
+1 5 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 1044
+Tempo de Execucao: 8.52197 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 8 6 
+4 7 0 
+1 5 2 
+Passo 1: 
+3 8 6 
+4 7 2 
+1 5 0 
+Passo 2: 
+3 8 6 
+4 7 2 
+1 0 5 
+Passo 3: 
+3 8 6 
+4 0 2 
+1 7 5 
+Passo 4: 
+3 0 6 
+4 8 2 
+1 7 5 
+Passo 5: 
+3 6 0 
+4 8 2 
+1 7 5 
+Passo 6: 
+3 6 2 
+4 8 0 
+1 7 5 
+Passo 7: 
+3 6 2 
+4 0 8 
+1 7 5 
+Passo 8: 
+3 6 2 
+0 4 8 
+1 7 5 
+Passo 9: 
+3 6 2 
+1 4 8 
+0 7 5 
+Passo 10: 
+3 6 2 
+1 4 8 
+7 0 5 
+Passo 11: 
+3 6 2 
+1 4 8 
+7 5 0 
+Passo 12: 
+3 6 2 
+1 4 0 
+7 5 8 
+Passo 13: 
+3 6 0 
+1 4 2 
+7 5 8 
+Passo 14: 
+3 0 6 
+1 4 2 
+7 5 8 
+Passo 15: 
+0 3 6 
+1 4 2 
+7 5 8 
+Passo 16: 
+1 3 6 
+0 4 2 
+7 5 8 
+Passo 17: 
+1 3 6 
+4 0 2 
+7 5 8 
+Passo 18: 
+1 3 6 
+4 2 0 
+7 5 8 
+Passo 19: 
+1 3 0 
+4 2 6 
+7 5 8 
+Passo 20: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 21: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 0 7 
+2 4 3 
+6 8 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 3421
+Tempo de Execucao: 29.8492 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 0 7 
+2 4 3 
+6 8 5 
+Passo 1: 
+0 1 7 
+2 4 3 
+6 8 5 
+Passo 2: 
+2 1 7 
+0 4 3 
+6 8 5 
+Passo 3: 
+2 1 7 
+4 0 3 
+6 8 5 
+Passo 4: 
+2 1 7 
+4 8 3 
+6 0 5 
+Passo 5: 
+2 1 7 
+4 8 3 
+0 6 5 
+Passo 6: 
+2 1 7 
+0 8 3 
+4 6 5 
+Passo 7: 
+2 1 7 
+8 0 3 
+4 6 5 
+Passo 8: 
+2 0 7 
+8 1 3 
+4 6 5 
+Passo 9: 
+2 7 0 
+8 1 3 
+4 6 5 
+Passo 10: 
+2 7 3 
+8 1 0 
+4 6 5 
+Passo 11: 
+2 7 3 
+8 1 5 
+4 6 0 
+Passo 12: 
+2 7 3 
+8 1 5 
+4 0 6 
+Passo 13: 
+2 7 3 
+8 1 5 
+0 4 6 
+Passo 14: 
+2 7 3 
+0 1 5 
+8 4 6 
+Passo 15: 
+2 7 3 
+1 0 5 
+8 4 6 
+Passo 16: 
+2 0 3 
+1 7 5 
+8 4 6 
+Passo 17: 
+0 2 3 
+1 7 5 
+8 4 6 
+Passo 18: 
+1 2 3 
+0 7 5 
+8 4 6 
+Passo 19: 
+1 2 3 
+7 0 5 
+8 4 6 
+Passo 20: 
+1 2 3 
+7 4 5 
+8 0 6 
+Passo 21: 
+1 2 3 
+7 4 5 
+0 8 6 
+Passo 22: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 23: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 6 7 
+5 8 0 
+4 1 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1699
+Tempo de Execucao: 14.632 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 6 7 
+5 8 0 
+4 1 2 
+Passo 1: 
+3 6 7 
+5 0 8 
+4 1 2 
+Passo 2: 
+3 6 7 
+5 1 8 
+4 0 2 
+Passo 3: 
+3 6 7 
+5 1 8 
+0 4 2 
+Passo 4: 
+3 6 7 
+0 1 8 
+5 4 2 
+Passo 5: 
+3 6 7 
+1 0 8 
+5 4 2 
+Passo 6: 
+3 6 7 
+1 8 0 
+5 4 2 
+Passo 7: 
+3 6 0 
+1 8 7 
+5 4 2 
+Passo 8: 
+3 0 6 
+1 8 7 
+5 4 2 
+Passo 9: 
+0 3 6 
+1 8 7 
+5 4 2 
+Passo 10: 
+1 3 6 
+0 8 7 
+5 4 2 
+Passo 11: 
+1 3 6 
+5 8 7 
+0 4 2 
+Passo 12: 
+1 3 6 
+5 8 7 
+4 0 2 
+Passo 13: 
+1 3 6 
+5 0 7 
+4 8 2 
+Passo 14: 
+1 3 6 
+5 7 0 
+4 8 2 
+Passo 15: 
+1 3 6 
+5 7 2 
+4 8 0 
+Passo 16: 
+1 3 6 
+5 7 2 
+4 0 8 
+Passo 17: 
+1 3 6 
+5 0 2 
+4 7 8 
+Passo 18: 
+1 3 6 
+5 2 0 
+4 7 8 
+Passo 19: 
+1 3 0 
+5 2 6 
+4 7 8 
+Passo 20: 
+1 0 3 
+5 2 6 
+4 7 8 
+Passo 21: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 22: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+6 2 0 
+3 1 4 
+8 7 5 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 26
+Estados Avaliados: 2943
+Tempo de Execucao: 24.1052 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+6 2 0 
+3 1 4 
+8 7 5 
+Passo 1: 
+6 0 2 
+3 1 4 
+8 7 5 
+Passo 2: 
+6 1 2 
+3 0 4 
+8 7 5 
+Passo 3: 
+6 1 2 
+0 3 4 
+8 7 5 
+Passo 4: 
+0 1 2 
+6 3 4 
+8 7 5 
+Passo 5: 
+1 0 2 
+6 3 4 
+8 7 5 
+Passo 6: 
+1 2 0 
+6 3 4 
+8 7 5 
+Passo 7: 
+1 2 4 
+6 3 0 
+8 7 5 
+Passo 8: 
+1 2 4 
+6 0 3 
+8 7 5 
+Passo 9: 
+1 2 4 
+0 6 3 
+8 7 5 
+Passo 10: 
+1 2 4 
+8 6 3 
+0 7 5 
+Passo 11: 
+1 2 4 
+8 6 3 
+7 0 5 
+Passo 12: 
+1 2 4 
+8 0 3 
+7 6 5 
+Passo 13: 
+1 2 4 
+0 8 3 
+7 6 5 
+Passo 14: 
+0 2 4 
+1 8 3 
+7 6 5 
+Passo 15: 
+2 0 4 
+1 8 3 
+7 6 5 
+Passo 16: 
+2 4 0 
+1 8 3 
+7 6 5 
+Passo 17: 
+2 4 3 
+1 8 0 
+7 6 5 
+Passo 18: 
+2 4 3 
+1 8 5 
+7 6 0 
+Passo 19: 
+2 4 3 
+1 8 5 
+7 0 6 
+Passo 20: 
+2 4 3 
+1 0 5 
+7 8 6 
+Passo 21: 
+2 0 3 
+1 4 5 
+7 8 6 
+Passo 22: 
+0 2 3 
+1 4 5 
+7 8 6 
+Passo 23: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 25: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 26: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 1 5 
+4 0 3 
+2 6 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 24
+Estados Avaliados: 2834
+Tempo de Execucao: 23.4697 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 1 5 
+4 0 3 
+2 6 8 
+Passo 1: 
+7 1 5 
+4 6 3 
+2 0 8 
+Passo 2: 
+7 1 5 
+4 6 3 
+0 2 8 
+Passo 3: 
+7 1 5 
+0 6 3 
+4 2 8 
+Passo 4: 
+0 1 5 
+7 6 3 
+4 2 8 
+Passo 5: 
+1 0 5 
+7 6 3 
+4 2 8 
+Passo 6: 
+1 5 0 
+7 6 3 
+4 2 8 
+Passo 7: 
+1 5 3 
+7 6 0 
+4 2 8 
+Passo 8: 
+1 5 3 
+7 0 6 
+4 2 8 
+Passo 9: 
+1 0 3 
+7 5 6 
+4 2 8 
+Passo 10: 
+0 1 3 
+7 5 6 
+4 2 8 
+Passo 11: 
+7 1 3 
+0 5 6 
+4 2 8 
+Passo 12: 
+7 1 3 
+5 0 6 
+4 2 8 
+Passo 13: 
+7 1 3 
+5 2 6 
+4 0 8 
+Passo 14: 
+7 1 3 
+5 2 6 
+0 4 8 
+Passo 15: 
+7 1 3 
+0 2 6 
+5 4 8 
+Passo 16: 
+0 1 3 
+7 2 6 
+5 4 8 
+Passo 17: 
+1 0 3 
+7 2 6 
+5 4 8 
+Passo 18: 
+1 2 3 
+7 0 6 
+5 4 8 
+Passo 19: 
+1 2 3 
+7 4 6 
+5 0 8 
+Passo 20: 
+1 2 3 
+7 4 6 
+0 5 8 
+Passo 21: 
+1 2 3 
+0 4 6 
+7 5 8 
+Passo 22: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 0 7 
+4 6 1 
+5 2 3 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1780
+Tempo de Execucao: 14.9418 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 0 7 
+4 6 1 
+5 2 3 
+Passo 1: 
+8 7 0 
+4 6 1 
+5 2 3 
+Passo 2: 
+8 7 1 
+4 6 0 
+5 2 3 
+Passo 3: 
+8 7 1 
+4 6 3 
+5 2 0 
+Passo 4: 
+8 7 1 
+4 6 3 
+5 0 2 
+Passo 5: 
+8 7 1 
+4 0 3 
+5 6 2 
+Passo 6: 
+8 0 1 
+4 7 3 
+5 6 2 
+Passo 7: 
+0 8 1 
+4 7 3 
+5 6 2 
+Passo 8: 
+4 8 1 
+0 7 3 
+5 6 2 
+Passo 9: 
+4 8 1 
+7 0 3 
+5 6 2 
+Passo 10: 
+4 0 1 
+7 8 3 
+5 6 2 
+Passo 11: 
+4 1 0 
+7 8 3 
+5 6 2 
+Passo 12: 
+4 1 3 
+7 8 0 
+5 6 2 
+Passo 13: 
+4 1 3 
+7 8 2 
+5 6 0 
+Passo 14: 
+4 1 3 
+7 8 2 
+5 0 6 
+Passo 15: 
+4 1 3 
+7 0 2 
+5 8 6 
+Passo 16: 
+4 1 3 
+7 2 0 
+5 8 6 
+Passo 17: 
+4 1 3 
+7 2 6 
+5 8 0 
+Passo 18: 
+4 1 3 
+7 2 6 
+5 0 8 
+Passo 19: 
+4 1 3 
+7 2 6 
+0 5 8 
+Passo 20: 
+4 1 3 
+0 2 6 
+7 5 8 
+Passo 21: 
+0 1 3 
+4 2 6 
+7 5 8 
+Passo 22: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 23: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 24: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+8 2 0 
+5 7 6 
+1 3 4 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 588
+Tempo de Execucao: 4.81901 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+8 2 0 
+5 7 6 
+1 3 4 
+Passo 1: 
+8 0 2 
+5 7 6 
+1 3 4 
+Passo 2: 
+0 8 2 
+5 7 6 
+1 3 4 
+Passo 3: 
+5 8 2 
+0 7 6 
+1 3 4 
+Passo 4: 
+5 8 2 
+7 0 6 
+1 3 4 
+Passo 5: 
+5 8 2 
+7 3 6 
+1 0 4 
+Passo 6: 
+5 8 2 
+7 3 6 
+1 4 0 
+Passo 7: 
+5 8 2 
+7 3 0 
+1 4 6 
+Passo 8: 
+5 8 2 
+7 0 3 
+1 4 6 
+Passo 9: 
+5 8 2 
+0 7 3 
+1 4 6 
+Passo 10: 
+5 8 2 
+1 7 3 
+0 4 6 
+Passo 11: 
+5 8 2 
+1 7 3 
+4 0 6 
+Passo 12: 
+5 8 2 
+1 0 3 
+4 7 6 
+Passo 13: 
+5 0 2 
+1 8 3 
+4 7 6 
+Passo 14: 
+0 5 2 
+1 8 3 
+4 7 6 
+Passo 15: 
+1 5 2 
+0 8 3 
+4 7 6 
+Passo 16: 
+1 5 2 
+4 8 3 
+0 7 6 
+Passo 17: 
+1 5 2 
+4 8 3 
+7 0 6 
+Passo 18: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 19: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 20: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 8 5 
+7 0 1 
+6 4 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 351
+Tempo de Execucao: 2.90271 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 8 5 
+7 0 1 
+6 4 2 
+Passo 1: 
+3 8 5 
+7 4 1 
+6 0 2 
+Passo 2: 
+3 8 5 
+7 4 1 
+0 6 2 
+Passo 3: 
+3 8 5 
+0 4 1 
+7 6 2 
+Passo 4: 
+3 8 5 
+4 0 1 
+7 6 2 
+Passo 5: 
+3 8 5 
+4 1 0 
+7 6 2 
+Passo 6: 
+3 8 5 
+4 1 2 
+7 6 0 
+Passo 7: 
+3 8 5 
+4 1 2 
+7 0 6 
+Passo 8: 
+3 8 5 
+4 1 2 
+0 7 6 
+Passo 9: 
+3 8 5 
+0 1 2 
+4 7 6 
+Passo 10: 
+3 8 5 
+1 0 2 
+4 7 6 
+Passo 11: 
+3 0 5 
+1 8 2 
+4 7 6 
+Passo 12: 
+0 3 5 
+1 8 2 
+4 7 6 
+Passo 13: 
+1 3 5 
+0 8 2 
+4 7 6 
+Passo 14: 
+1 3 5 
+4 8 2 
+0 7 6 
+Passo 15: 
+1 3 5 
+4 8 2 
+7 0 6 
+Passo 16: 
+1 3 5 
+4 0 2 
+7 8 6 
+Passo 17: 
+1 3 5 
+4 2 0 
+7 8 6 
+Passo 18: 
+1 3 0 
+4 2 5 
+7 8 6 
+Passo 19: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 21: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+3 5 4 
+1 7 6 
+0 2 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 20
+Estados Avaliados: 286
+Tempo de Execucao: 2.2083 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+3 5 4 
+1 7 6 
+0 2 8 
+Passo 1: 
+3 5 4 
+1 7 6 
+2 0 8 
+Passo 2: 
+3 5 4 
+1 0 6 
+2 7 8 
+Passo 3: 
+3 5 4 
+0 1 6 
+2 7 8 
+Passo 4: 
+3 5 4 
+2 1 6 
+0 7 8 
+Passo 5: 
+3 5 4 
+2 1 6 
+7 0 8 
+Passo 6: 
+3 5 4 
+2 1 6 
+7 8 0 
+Passo 7: 
+3 5 4 
+2 1 0 
+7 8 6 
+Passo 8: 
+3 5 0 
+2 1 4 
+7 8 6 
+Passo 9: 
+3 0 5 
+2 1 4 
+7 8 6 
+Passo 10: 
+0 3 5 
+2 1 4 
+7 8 6 
+Passo 11: 
+2 3 5 
+0 1 4 
+7 8 6 
+Passo 12: 
+2 3 5 
+1 0 4 
+7 8 6 
+Passo 13: 
+2 3 5 
+1 4 0 
+7 8 6 
+Passo 14: 
+2 3 0 
+1 4 5 
+7 8 6 
+Passo 15: 
+2 0 3 
+1 4 5 
+7 8 6 
+Passo 16: 
+0 2 3 
+1 4 5 
+7 8 6 
+Passo 17: 
+1 2 3 
+0 4 5 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 19: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 20: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+0 2 8 
+5 4 1 
+7 3 6 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 22
+Estados Avaliados: 1028
+Tempo de Execucao: 8.25702 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+0 2 8 
+5 4 1 
+7 3 6 
+Passo 1: 
+5 2 8 
+0 4 1 
+7 3 6 
+Passo 2: 
+5 2 8 
+4 0 1 
+7 3 6 
+Passo 3: 
+5 2 8 
+4 1 0 
+7 3 6 
+Passo 4: 
+5 2 0 
+4 1 8 
+7 3 6 
+Passo 5: 
+5 0 2 
+4 1 8 
+7 3 6 
+Passo 6: 
+5 1 2 
+4 0 8 
+7 3 6 
+Passo 7: 
+5 1 2 
+4 3 8 
+7 0 6 
+Passo 8: 
+5 1 2 
+4 3 8 
+7 6 0 
+Passo 9: 
+5 1 2 
+4 3 0 
+7 6 8 
+Passo 10: 
+5 1 2 
+4 0 3 
+7 6 8 
+Passo 11: 
+5 1 2 
+4 6 3 
+7 0 8 
+Passo 12: 
+5 1 2 
+4 6 3 
+0 7 8 
+Passo 13: 
+5 1 2 
+0 6 3 
+4 7 8 
+Passo 14: 
+0 1 2 
+5 6 3 
+4 7 8 
+Passo 15: 
+1 0 2 
+5 6 3 
+4 7 8 
+Passo 16: 
+1 2 0 
+5 6 3 
+4 7 8 
+Passo 17: 
+1 2 3 
+5 6 0 
+4 7 8 
+Passo 18: 
+1 2 3 
+5 0 6 
+4 7 8 
+Passo 19: 
+1 2 3 
+0 5 6 
+4 7 8 
+Passo 20: 
+1 2 3 
+4 5 6 
+0 7 8 
+Passo 21: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+4 3 7 
+0 6 1 
+5 8 2 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 23
+Estados Avaliados: 737
+Tempo de Execucao: 6.07864 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+4 3 7 
+0 6 1 
+5 8 2 
+Passo 1: 
+4 3 7 
+5 6 1 
+0 8 2 
+Passo 2: 
+4 3 7 
+5 6 1 
+8 0 2 
+Passo 3: 
+4 3 7 
+5 0 1 
+8 6 2 
+Passo 4: 
+4 3 7 
+5 1 0 
+8 6 2 
+Passo 5: 
+4 3 0 
+5 1 7 
+8 6 2 
+Passo 6: 
+4 0 3 
+5 1 7 
+8 6 2 
+Passo 7: 
+4 1 3 
+5 0 7 
+8 6 2 
+Passo 8: 
+4 1 3 
+5 7 0 
+8 6 2 
+Passo 9: 
+4 1 3 
+5 7 2 
+8 6 0 
+Passo 10: 
+4 1 3 
+5 7 2 
+8 0 6 
+Passo 11: 
+4 1 3 
+5 7 2 
+0 8 6 
+Passo 12: 
+4 1 3 
+0 7 2 
+5 8 6 
+Passo 13: 
+4 1 3 
+7 0 2 
+5 8 6 
+Passo 14: 
+4 1 3 
+7 2 0 
+5 8 6 
+Passo 15: 
+4 1 3 
+7 2 6 
+5 8 0 
+Passo 16: 
+4 1 3 
+7 2 6 
+5 0 8 
+Passo 17: 
+4 1 3 
+7 2 6 
+0 5 8 
+Passo 18: 
+4 1 3 
+0 2 6 
+7 5 8 
+Passo 19: 
+0 1 3 
+4 2 6 
+7 5 8 
+Passo 20: 
+1 0 3 
+4 2 6 
+7 5 8 
+Passo 21: 
+1 2 3 
+4 0 6 
+7 5 8 
+Passo 22: 
+1 2 3 
+4 5 6 
+7 0 8 
+Passo 23: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+2 1 3 
+4 6 5 
+0 7 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 16
+Estados Avaliados: 243
+Tempo de Execucao: 1.91152 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+2 1 3 
+4 6 5 
+0 7 8 
+Passo 1: 
+2 1 3 
+0 6 5 
+4 7 8 
+Passo 2: 
+0 1 3 
+2 6 5 
+4 7 8 
+Passo 3: 
+1 0 3 
+2 6 5 
+4 7 8 
+Passo 4: 
+1 3 0 
+2 6 5 
+4 7 8 
+Passo 5: 
+1 3 5 
+2 6 0 
+4 7 8 
+Passo 6: 
+1 3 5 
+2 0 6 
+4 7 8 
+Passo 7: 
+1 3 5 
+0 2 6 
+4 7 8 
+Passo 8: 
+1 3 5 
+4 2 6 
+0 7 8 
+Passo 9: 
+1 3 5 
+4 2 6 
+7 0 8 
+Passo 10: 
+1 3 5 
+4 2 6 
+7 8 0 
+Passo 11: 
+1 3 5 
+4 2 0 
+7 8 6 
+Passo 12: 
+1 3 0 
+4 2 5 
+7 8 6 
+Passo 13: 
+1 0 3 
+4 2 5 
+7 8 6 
+Passo 14: 
+1 2 3 
+4 0 5 
+7 8 6 
+Passo 15: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 16: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+1 0 5 
+4 6 2 
+7 3 8 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 11
+Estados Avaliados: 28
+Tempo de Execucao: 0.204675 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+1 0 5 
+4 6 2 
+7 3 8 
+Passo 1: 
+1 5 0 
+4 6 2 
+7 3 8 
+Passo 2: 
+1 5 2 
+4 6 0 
+7 3 8 
+Passo 3: 
+1 5 2 
+4 0 6 
+7 3 8 
+Passo 4: 
+1 5 2 
+4 3 6 
+7 0 8 
+Passo 5: 
+1 5 2 
+4 3 6 
+7 8 0 
+Passo 6: 
+1 5 2 
+4 3 0 
+7 8 6 
+Passo 7: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 8: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 9: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 10: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 11: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+7 2 3 
+1 5 4 
+8 6 0 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 18
+Estados Avaliados: 307
+Tempo de Execucao: 2.31723 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+7 2 3 
+1 5 4 
+8 6 0 
+Passo 1: 
+7 2 3 
+1 5 4 
+8 0 6 
+Passo 2: 
+7 2 3 
+1 0 4 
+8 5 6 
+Passo 3: 
+7 2 3 
+1 4 0 
+8 5 6 
+Passo 4: 
+7 2 0 
+1 4 3 
+8 5 6 
+Passo 5: 
+7 0 2 
+1 4 3 
+8 5 6 
+Passo 6: 
+7 4 2 
+1 0 3 
+8 5 6 
+Passo 7: 
+7 4 2 
+0 1 3 
+8 5 6 
+Passo 8: 
+0 4 2 
+7 1 3 
+8 5 6 
+Passo 9: 
+4 0 2 
+7 1 3 
+8 5 6 
+Passo 10: 
+4 1 2 
+7 0 3 
+8 5 6 
+Passo 11: 
+4 1 2 
+7 5 3 
+8 0 6 
+Passo 12: 
+4 1 2 
+7 5 3 
+0 8 6 
+Passo 13: 
+4 1 2 
+0 5 3 
+7 8 6 
+Passo 14: 
+0 1 2 
+4 5 3 
+7 8 6 
+Passo 15: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 16: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 17: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 18: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+
+5 7 2 
+6 4 0 
+8 3 1 
+--- SOLUÇÃO ENCONTRADA ---
+Custo Ótimo (Movimentos): 25
+Estados Avaliados: 1960
+Tempo de Execucao: 16.0333 ms
+
+--- SEQUENCIA DE MOVIMENTOS ---
+Passo 0: 
+5 7 2 
+6 4 0 
+8 3 1 
+Passo 1: 
+5 7 2 
+6 4 1 
+8 3 0 
+Passo 2: 
+5 7 2 
+6 4 1 
+8 0 3 
+Passo 3: 
+5 7 2 
+6 0 1 
+8 4 3 
+Passo 4: 
+5 7 2 
+0 6 1 
+8 4 3 
+Passo 5: 
+5 7 2 
+8 6 1 
+0 4 3 
+Passo 6: 
+5 7 2 
+8 6 1 
+4 0 3 
+Passo 7: 
+5 7 2 
+8 0 1 
+4 6 3 
+Passo 8: 
+5 7 2 
+8 1 0 
+4 6 3 
+Passo 9: 
+5 7 2 
+8 1 3 
+4 6 0 
+Passo 10: 
+5 7 2 
+8 1 3 
+4 0 6 
+Passo 11: 
+5 7 2 
+8 1 3 
+0 4 6 
+Passo 12: 
+5 7 2 
+0 1 3 
+8 4 6 
+Passo 13: 
+5 7 2 
+1 0 3 
+8 4 6 
+Passo 14: 
+5 0 2 
+1 7 3 
+8 4 6 
+Passo 15: 
+0 5 2 
+1 7 3 
+8 4 6 
+Passo 16: 
+1 5 2 
+0 7 3 
+8 4 6 
+Passo 17: 
+1 5 2 
+7 0 3 
+8 4 6 
+Passo 18: 
+1 5 2 
+7 4 3 
+8 0 6 
+Passo 19: 
+1 5 2 
+7 4 3 
+0 8 6 
+Passo 20: 
+1 5 2 
+0 4 3 
+7 8 6 
+Passo 21: 
+1 5 2 
+4 0 3 
+7 8 6 
+Passo 22: 
+1 0 2 
+4 5 3 
+7 8 6 
+Passo 23: 
+1 2 0 
+4 5 3 
+7 8 6 
+Passo 24: 
+1 2 3 
+4 5 0 
+7 8 6 
+Passo 25: 
+1 2 3 
+4 5 6 
+7 8 0 
+-------------------------------
+

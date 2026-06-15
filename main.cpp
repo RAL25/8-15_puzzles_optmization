@@ -1,36 +1,83 @@
+#include <fstream>
 #include <iostream>
 #include <vector>
-#include "a-star8.hpp"
+#include <filesystem>
+
+#include "Instance.hpp"
+#include "Solver.hpp"
+#include "FileUtils.hpp"
+
+// #include "a-star8.hpp"
 // #include "a-star15.hpp"
 // #include "ida-star15.hpp"
 // #include "ida-star15-gpt.hpp"
-using namespace std;
 
-int main(){
+using namespace std;
+namespace fs = std::filesystem;
+
+int main() {
+
     int temp;
 
-    // Enquanto conseguir ler o primeiro número de uma linha
-    while (cin >> temp) {
-        vector<int> tabuleiro(9); // Já cria o vetor com tamanho 9
-        tabuleiro[0] = temp;
+    string puzzle_8in = "./ins/8puzzle_instances.txt";
+    string puzzle_15in = "./ins/15puzzle_instances.txt";
 
-        for (int i = 1; i < 9; i++) {
-            cin >> tabuleiro[i];
-        }
-
-        for(int a : tabuleiro){
-            cout<<a<<" ";
-        }
-        cout<<endl;
-        // Envia este tabuleiro específico para ser resolvido
-        solveAStar(tabuleiro);
-    // solve();
+    if (!fs::exists(puzzle_8in)) {
+        cerr << "Erro: O diretorio '" << puzzle_8in << "' nao foi encontrado!"
+            << endl;
+        return 1;
     }
 
+    if (!fs::exists(puzzle_15in)) {
+        cerr << "Erro: O diretorio '" << puzzle_15in << "' nao foi encontrado!"
+            << endl;
+        return 1;
+    }
+
+    // ifstream input8File(puzzle_8in);
+    // vector<Solution> solutions8;
+
+    // while (input8File >> temp) {
+    //     vector<int> tabuleiro(9);
+    //     tabuleiro[0] = temp;
+
+    //     for (int i = 1; i < 9; i++) {
+    //         input8File >> tabuleiro[i];
+    //     }
+
+    //     Instance<3> instance(tabuleiro);
+    //     instance.printInstance();
+
+    //     const vector<int> GOAL = { 1, 2, 3, 4, 5, 6, 7, 8, 0 };
+    //     AStartSolver<3> solver(GOAL);
+
+    //     Solution solution = solver.solve(instance);
+    //     solutions8.push_back(solution);
+    // }
+    // input8File.close();
+    // FileUtils::exportToCSV("resultados_8puzzle_manhattan_linear_conflict.csv", solutions8);
+
+    ifstream input15File(puzzle_15in);
+    vector<Solution> solutions15;
+
+    while (input15File >> temp) {
+        vector<int> tabuleiro(16);
+        tabuleiro[0] = temp;
+
+        for (int i = 1; i < 16; i++) {
+            input15File >> tabuleiro[i];
+        }
+
+        Instance<4> instance(tabuleiro);
+        instance.printInstance();
+
+        const vector<int> GOAL = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 0 };
+        AStartSolver<4> solver(GOAL);
+
+        Solution solution = solver.solve(instance);
+        solutions15.push_back(solution);
+    }
+    input15File.close();
+    FileUtils::exportToCSV("resultados_15puzzle_manhattan_linear_conflict.csv", solutions15);
+
 }
-// g++ -o main main.cpp
-// ./main < exemplo.txt
-//  g++ -g -Wall -Werror main.cpp
-/*
-./a.out < ins/exemplo15.txt & pid=$!; tempo=0; while kill -0 $pid 2>/dev/null; do sleep 1; tempo=$((tempo+1)); echo -ne "\r⏱️  Tempo Decorrido: ${tempo}s"; done; 
-*/
