@@ -1,0 +1,23 @@
+Modularizei o código da seguinte forma:
+
+
+//-------------------------------FileUtils.hpp
+
+
+//-------------------------------Heuristics.hpp
+
+//-------------------------------Instance.hpp
+
+//-------------------------------Solution.hpp
+
+//-------------------------------Solver.hpp
+
+//-------------------------------State.hpp
+
+//-------------------------------main.cpp
+
+//-------------------------------IDASolver.hpp
+
+//-------------------------------
+
+Como o A* para o 15 puzzle consome muita memória, tem como fazer um IDA* com alguma heurística que seja mais rápido que o mostrado e que resolva em menos de uma hora?
