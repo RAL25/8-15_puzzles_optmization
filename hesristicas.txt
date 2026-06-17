@@ -1,0 +1,32 @@
+Explicação das heurísticas:
+Distância de Manhattan: Para cada peça fora do lugar, calcula-se a diferença absoluta entre sua linha atual e sua linha final, somada à diferença absoluta entre sua coluna atual e sua coluna final.
+Fórmula: \(\Delta X + \Delta Y = \vert{}x_{atual} - x_{final}\vert{} + \vert{}y_{atual} - y_{final}\vert{}\)
+Exemplo: Se a peça "5" está na coordenada (0,0) e o seu lugar correto é na (2,1), a Distância de Manhattan dela é \(\vert{}0 - 2\vert{} + \vert{}0 - 1\vert{} = 2 + 1 = 3\). A heurística final do tabuleiro é a soma das distâncias de todas as peças
+
+Conflito Linear (Linear Conflict): Um conflito linear ocorre se duas peças \(A\) e \(B\) estão na mesma linha (ou coluna), os seus destinos finais também são nessa mesma linha (ou coluna), mas \(A\) está à esquerda de \(B\) enquanto o destino de \(A\) está à direita do destino de B.Custo
+
+Pattern Database (Banco de Dados de Padrões): 
+- Escolhe-se um subgrupo de peças (por exemplo, apenas as peças de 1 a 7 do Jogo os 15, ignorando o resto do tabuleiro).
+- Antes de rodar o IDA*, o sistema faz uma busca reversa a partir do estado objetivo para descobrir o número exato de movimentos necessários para colocar esse subgrupo de peças em suas posições corretas, considerando todos os arranjos possíveis delas.
+- Essas combinações e seus respectivos custos reais são salvos em uma tabela (banco de dados).
+- Durante o IDA*: Quando o algoritmo avalia um nó, ele olha para o tabuleiro, vê a configuração atual daquelas peças específicas (1 a 7) e faz uma consulta instantânea na tabela para obter o valor de \(h(n)\).
+
+
+Diferença entra A* e IDA*: A diferença fundamental é que o A* guarda a árvore inteira que descobriu, enquanto o IDA* guarda apenas o caminho atual da busca.
+
+Memória para o A*:
+A memória cresce aproximadamente com:
+
+O(b^d)
+
+onde:
+b = fator de ramificação (~2 a 3 no 15-puzzle)
+d = profundidade da solução
+
+Memória para o IDA*:
+A memória cresce aproximadamente com:
+
+O(d)
+
+onde:
+d = profundidade da solução

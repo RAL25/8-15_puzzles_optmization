@@ -4,7 +4,7 @@
 #include <filesystem>
 
 #include "Instance.hpp"
-#include "Solver.hpp"         // A* original (para 8-puzzle)
+// #include "Solver.hpp"         // A* original (para 8-puzzle)
 #include "IDASolver.hpp"      // IDA* otimizado (para 15-puzzle)
 #include "FileUtils.hpp"
 
@@ -34,7 +34,8 @@ namespace fs = std::filesystem;
 
 int main() {
     int temp;
-
+    // Inicializar as tabelas globais
+    init_game_data();
     // string puzzle_8in  = "./ins/8puzzle_instances.txt";
     string puzzle_15in = "./ins/exemplo15.txt";
 
