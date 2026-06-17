@@ -95,6 +95,7 @@ public:
         optimal_cost = -1;
 
         vector<int> current_board = instance.getBoard();
+        vector<int> initial_board = current_board;
         
         int zero_idx = -1;
         for (size_t i = 0; i < current_board.size(); i++) {
@@ -128,13 +129,13 @@ public:
                 cout << "Tempo de Execucao: " << execution_time_ms << " ms" << endl;
 
                 printPath(path);
-                return Solution(current_board, optimal_cost, states_evaluated, execution_time_ms);
+                return Solution(initial_board, GOAL, optimal_cost, states_evaluated, execution_time_ms);
             }
             
             // Se a busca esgotar sem achar (impossível se tiver solução), previne loop infinito
             if (t == INT32_MAX) {
                 cout << "Nao foi possivel encontrar uma solucao." << endl;
-                return Solution({}, -1, states_evaluated, 0.0);
+                return Solution(initial_board, {}, -1, states_evaluated, 0.0);
             }
 
             // O novo limite passa a ser o menor 'f' que excedeu o limite anterior

@@ -127,6 +127,6 @@ public:
         }
 
         cout << "Nao foi possivel encontrar uma solucao." << endl;
-        return Solution({}, -1, 0, 0.0);
+        return Solution(initialBoard, {}, -1, 0, 0.0);
     }
 };

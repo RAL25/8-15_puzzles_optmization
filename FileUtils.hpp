@@ -31,9 +31,9 @@ public:
                     initial_board_str += " "; // Adiciona um separador entre os números
                 }
             }
-            board_str += "]";
+            initial_board_str += "]";
 
-            file << board_str << ";"
+            file << initial_board_str << ";"
                 << sol.getOptimalCost() << ";"
                 << sol.getStatesEvaluated() << ";"
                 << sol.getExecutionTimeMs() << "\n";

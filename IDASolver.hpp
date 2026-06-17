@@ -332,12 +332,12 @@ public:
                 cout << "Tempo de Execucao:        " << execution_time_ms   << " ms" << endl;
 
                 // printPath(initial_board, moves);
-                return Solution(GOAL, optimal_cost, states_evaluated, execution_time_ms);
+                return Solution(initial_board, GOAL, optimal_cost, states_evaluated, execution_time_ms);
             }
 
             if (t == INT_MAX) {
                 cout << "Sem solucao possivel." << endl;
-                return Solution({}, -1, states_evaluated, 0.0);
+                return Solution(initial_board, {}, -1, states_evaluated, 0.0);
             }
 
             bound = t;
