@@ -104,7 +104,7 @@ public:
                 cout << "Tempo de Execucao: " << duration.count() << " ms" << endl;
 
                 printPath(current);
-                return Solution(current->board, current->currentCost, states_evaluated, execution_time_ms);
+                return Solution(initialBoard, current->board, current->currentCost, states_evaluated, execution_time_ms);
             }
 
             // Expande os nós vizinhos gerando novos estados válidos

@@ -22,13 +22,13 @@ public:
 
         // Escreve os dados de cada solução lida
         for (const auto& sol : solutions) {
-            string board_str = "[";
-            const auto& board = sol.getBoard();
+            string initial_board_str = "[";
+            const auto& initial_board = sol.getInitialBoard();
 
-            for (size_t i = 0; i < board.size(); ++i) {
-                board_str += to_string(board[i]);
-                if (i < board.size() - 1) {
-                    board_str += " "; // Adiciona um separador entre os números
+            for (size_t i = 0; i < initial_board.size(); ++i) {
+                initial_board_str += to_string(initial_board[i]);
+                if (i < initial_board.size() - 1) {
+                    initial_board_str += " "; // Adiciona um separador entre os números
                 }
             }
             board_str += "]";
